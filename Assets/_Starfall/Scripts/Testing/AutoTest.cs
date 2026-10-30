@@ -442,6 +442,13 @@ namespace Starfall
             gm.UI.OpenHighscores();
             yield return new WaitForSecondsRealtime(1.0f);
             yield return ShotWait("highscores");
+            for (int b = 1; b < 3; b++)
+            {
+                gm.UI.SwitchBoardForTest();
+                yield return new WaitForSecondsRealtime(0.5f);
+                yield return ShotWait("highscores_board" + b);
+            }
+            gm.UI.SwitchBoardForTest();
             gm.UI.CloseHighscores();
             yield return new WaitForSecondsRealtime(0.5f);
             gm.UI.OpenAchievements();

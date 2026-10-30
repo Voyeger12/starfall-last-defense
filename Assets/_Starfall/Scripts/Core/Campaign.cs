@@ -19,6 +19,8 @@ namespace Starfall
         public int colonyPoints;
         public int bestAct;                                 // highest act ever completed
         public bool won;                                    // the mothership fell – the campaign is complete
+        // totals over the completed acts (the victory screen shows the whole campaign)
+        public int kills, bosses, maxCombo, shotsFired, shotsHit;
     }
 
     /// <summary>
@@ -133,6 +135,15 @@ namespace Starfall
             s.colonyLevel = colony.Level;
             s.colonyPoints = colony.Points;
             s.colonyRanks = colony.RanksSnapshot();
+            var st = GameManager.I != null ? GameManager.I.Score.Stats : null;
+            if (st != null)
+            {
+                s.kills += st.kills;
+                s.bosses += st.bossesDefeated;
+                s.maxCombo = Mathf.Max(s.maxCombo, st.maxCombo);
+                s.shotsFired += st.shotsFired;
+                s.shotsHit += st.shotsHit;
+            }
             SaveSystem.SaveMeta();
             Active = false;
         }

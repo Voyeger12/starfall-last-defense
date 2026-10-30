@@ -549,8 +549,22 @@ namespace Starfall
                 }
                 scoreRows.Add(row);
             }
-            AddButton(s, "BACK", new Vector2(0, -330), CloseHighscores, 420);
+            AddOption(s, "LIST", new Vector2(0, -300), () => Loc.T(BoardNames[(int)board]), null, d => SwitchBoard(d), () => SwitchBoard(1));
+            AddButton(s, "BACK", new Vector2(0, -376), CloseHighscores, 420);
             s.onBack = CloseHighscores;
+        }
+
+        static readonly string[] BoardNames = { "CAMPAIGN", "ENDLESS MODE", "DAILY CHALLENGE" };
+        static SaveSystem.Board board = SaveSystem.Board.Campaign;
+
+        public void SwitchBoardForTest() => SwitchBoard(1);
+
+        void SwitchBoard(int d)
+        {
+            board = (SaveSystem.Board)(((int)board + d + 3) % 3);
+            GameManager.I.Audio.Play(SfxId.UiMove, 0.7f);
+            FillHighscores();
+            RefreshAll();
         }
 
         static string FormatDailyDate(string iso)
@@ -562,7 +576,13 @@ namespace Starfall
         public void OpenHighscores()
         {
             mainMenu.Hide();
-            var list = SaveSystem.Highscores;
+            FillHighscores();
+            Open(highscores, 0);
+        }
+
+        void FillHighscores()
+        {
+            var list = SaveSystem.BoardEntries(board);
             for (int r = 0; r < scoreRows.Count; r++)
             {
                 var row = scoreRows[r];
@@ -575,14 +595,13 @@ namespace Starfall
                 // daily runs are marked with their date – they are played under that day's rules, not a difficulty
                 row[2].text = !has ? "-" : daily ? Loc.T("DAILY") + "  " + FormatDailyDate(list[r].daily)
                     : act ? (list[r].act > Campaign.Acts.Length ? Loc.T("VICTORY") : Loc.F("ACT {0}", list[r].act))
-                    : endless ? Loc.T("ENDLESS") : Loc.T(Progression.Difficulties[Mathf.Clamp(list[r].difficulty, 0, 3)].name);
+                    : Loc.T(Progression.Difficulties[Mathf.Clamp(list[r].difficulty, 0, 3)].name);
                 row[3].text = has ? list[r].wave.ToString() : "-";
                 row[4].text = has ? list[r].score.ToString("N0") : "0";
                 Color c = !has ? Theme.TextFaint : r == 0 ? Theme.Accent2 : r < 3 ? Theme.Text : Theme.TextDim;
                 foreach (var t in row) t.color = c;
                 row[2].color = daily ? Theme.Accent2 : act ? (list[r].act > Campaign.Acts.Length ? Theme.Success : Theme.Accent) : endless ? EndlessTag : has ? Theme.TextDim : Theme.TextFaint;
             }
-            Open(highscores, 0);
         }
 
         public void CloseHighscores()
@@ -606,12 +625,29 @@ namespace Starfall
             AddButton(s, "MAIN MENU", new Vector2(0, -44), () => GameManager.I.ReturnToMenu(), 440);
             AddButton(s, "QUIT GAME", new Vector2(0, -110), () => GameManager.I.Quit(), 440);
             s.onBack = () => GameManager.I.Resume();
+            // rules in force (endless mode collects them, a daily has its own)
+            pauseRulesHead = UIFactory.Label(s.content, "", 18, Theme.Accent2, TextAnchor.MiddleCenter);
+            UIFactory.Place(pauseRulesHead.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, -222), new Vector2(1400, 30));
+            pauseRules = UIFactory.Label(s.content, "", 20, Theme.TextDim, TextAnchor.UpperCenter, FontStyle.Normal);
+            UIFactory.Place(pauseRules.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, -300), new Vector2(1400, 130));
+        }
+
+        Text pauseRulesHead, pauseRules;
+
+        void RefreshPauseRules()
+        {
+            var rules = Endless.Active ? Endless.Rules : DailyChallenge.Active ? DailyChallenge.Modifiers : null;
+            bool any = rules != null && rules.Count > 0;
+            pauseRulesHead.text = any ? UIFactory.Spaced(Loc.T("ACTIVE RULES")) : "";
+            var lines = new List<string>();
+            if (any) foreach (var m in rules) lines.Add(Loc.T(DailyChallenge.ModifierName(m)) + "  –  " + Loc.T(DailyChallenge.ModifierDescription(m)));
+            pauseRules.text = string.Join("\n", lines);
         }
 
         public void ShowPause(bool on)
         {
             hudGroup.alpha = on ? 0.18f : 1f;
-            if (on) Open(pause, 0);
+            if (on) { RefreshPauseRules(); Open(pause, 0); }
             else
             {
                 pause.Hide();
@@ -753,7 +789,7 @@ namespace Starfall
             title.color = Theme.Text;
             goReason = UIFactory.Label(s.content, "", 22, Theme.Danger, TextAnchor.MiddleCenter);
             UIFactory.Place(goReason.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, 334), new Vector2(1200, 36));
-            Decor(s.content, 308, 1000, Theme.Danger);
+            goDecor = Decor(s.content, 308, 1000, Theme.Danger);
             MenuKit.Panel(s.content, new Vector2(0, 100), new Vector2(780, 400), Theme.Line);
             var scoreBand = UIFactory.Img(s.content, db.uiSolid, Theme.A(Theme.Surface, 0.7f));
             UIFactory.Place(scoreBand.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, 255), new Vector2(740, 58));
@@ -802,6 +838,8 @@ namespace Starfall
             s.inputDelay = 1.0f;
         }
 
+        Image goDecor;
+        bool victoryNext;
         string lastDaily = "";
         int lastAct;
         bool lastEndless;
@@ -813,25 +851,28 @@ namespace Starfall
         /// <summary>Campaign won: the run summary as a victory, tagged "VICTORY" in the Hall of Fame.</summary>
         public void ShowVictory(RunStats stats, int credits)
         {
+            victoryNext = true;
             ShowGameOver(stats, credits, "HAVEN IS SAVED", false);
             victory = true;
-            lastAct = Campaign.Acts.Length + 1;
-            lastEndless = false;
             goTitle.GetComponent<LocLabel>().Set("VICTORY");
             goTitle.color = Theme.Accent2;
             goReason.color = Theme.Success;
+            goDecor.color = Theme.A(Theme.Accent2, 0.9f);
             goAgain.label.GetComponent<LocLabel>().Set("ENDLESS MODE");
         }
 
         public void ShowGameOver(RunStats stats, int credits, string reason, bool unlockedNightmare)
         {
             lastDaily = DailyChallenge.Active ? DailyChallenge.Today : "";
-            lastAct = Campaign.Active ? Campaign.Current.number : 0;
-            lastEndless = Endless.Active;
+            lastAct = victoryNext ? Campaign.Acts.Length + 1 : Campaign.Active ? Campaign.Current.number : 0;
+            lastEndless = !victoryNext && Endless.Active;
+            victoryNext = false;
+            board = SaveSystem.BoardOf(lastDaily, lastAct);
             victory = false;
             goTitle.GetComponent<LocLabel>().Set("GAME OVER");
             goTitle.color = Theme.Text;
             goReason.color = Theme.Danger;
+            goDecor.color = Theme.A(Theme.Danger, 0.9f);
             goAgain.label.GetComponent<LocLabel>().Set(lastAct > 0 ? "RETRY ACT" : "PLAY AGAIN");
             HideAllScreens();
             HideBanners();
@@ -840,7 +881,7 @@ namespace Starfall
             lastCredits = credits;
             goReason.text = UIFactory.Spaced(Loc.T(reason));
             goUnlock.gameObject.SetActive(unlockedNightmare);
-            bool qualifies = SaveSystem.Qualifies(stats.score);
+            bool qualifies = SaveSystem.Qualifies(stats.score, board);
             goNewHigh.gameObject.SetActive(stats.score > SaveSystem.BestScore);
             entryRoot.gameObject.SetActive(qualifies);
             goRank.text = "";

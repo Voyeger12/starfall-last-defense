@@ -421,6 +421,14 @@ namespace Starfall
             meta.campaign.won = true;
             meta.endlessUnlocked = true;
             SaveSystem.SaveMeta();
+            // the victory screen sums up the whole campaign, not only the last act
+            var total = meta.campaign;
+            stats.wavesCleared = Waves.WaveNumber;
+            stats.kills = total.kills;
+            stats.bossesDefeated = total.bosses;
+            stats.maxCombo = total.maxCombo;
+            stats.shotsFired = total.shotsFired;
+            stats.shotsHit = total.shotsHit;
             Prototypes.EndRun();
             Achievements.CheckFleet();
 

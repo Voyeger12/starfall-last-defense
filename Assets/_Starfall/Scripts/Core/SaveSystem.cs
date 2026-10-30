@@ -322,21 +322,35 @@ namespace Starfall
             PlayerPrefs.Save();
         }
 
-        public static bool Qualifies(int score)
+        /// <summary>The Hall of Fame keeps one top list per mode (up to <see cref="MaxEntries"/> each).</summary>
+        public enum Board { Campaign, Endless, Daily }
+
+        /// <summary>Daily runs carry their date, campaign runs their act; everything else (endless, the seeded rivals and
+        /// runs from before the campaign) sits on the endless board.</summary>
+        public static Board BoardOf(string dailyDate, int act) => !string.IsNullOrEmpty(dailyDate) ? Board.Daily : act > 0 ? Board.Campaign : Board.Endless;
+        public static Board BoardOf(HighscoreEntry e) => BoardOf(e.daily, e.act);
+
+        /// <summary>One board, best first.</summary>
+        public static List<HighscoreEntry> BoardEntries(Board b) => Highscores.FindAll(e => BoardOf(e) == b);
+
+        public static bool Qualifies(int score, Board b)
         {
-            return score > 0 && (Highscores.Count < MaxEntries || score > Highscores[Highscores.Count - 1].score);
+            var list = BoardEntries(b);
+            return score > 0 && (list.Count < MaxEntries || score > list[list.Count - 1].score);
         }
 
-        /// <summary>Inserts an entry and returns its rank (0-based) or -1.</summary>
+        /// <summary>Inserts an entry and returns its rank on its board (0-based) or -1.</summary>
         public static int Submit(string name, int score, int wave, int difficulty, string dailyDate = "", int act = 0, bool endless = false)
         {
-            if (!Qualifies(score)) return -1;
+            var board = BoardOf(dailyDate, act);
+            if (!Qualifies(score, board)) return -1;
             var e = new HighscoreEntry { name = string.IsNullOrWhiteSpace(name) ? "ACE" : name.Trim().ToUpperInvariant(), score = score, wave = wave, difficulty = difficulty, daily = dailyDate ?? "", act = act, endless = endless };
             Highscores.Add(e);
             Highscores.Sort((a, b) => b.score.CompareTo(a.score));
-            while (Highscores.Count > MaxEntries) Highscores.RemoveAt(Highscores.Count - 1);
+            var list = BoardEntries(board);
+            for (int i = MaxEntries; i < list.Count; i++) Highscores.Remove(list[i]);
             WriteScores();
-            return Highscores.IndexOf(e);
+            return BoardEntries(board).IndexOf(e);
         }
     }
 }

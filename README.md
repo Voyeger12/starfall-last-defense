@@ -92,7 +92,9 @@ Ablauf: Unity-Splash ("Made with Unity", Unity-Einstellung im Builder) → Studi
   - Jede 5. Welle ist ein Boss zufälligen Typs, nie zweimal derselbe hintereinander. Alle vier Bosse steigt die Stufe (MK II, MK III …). Ab dem 6. Boss kann das Mutterschiff zurückkehren.
   - Alle 10 Wellen kommt eine Regel aus dem Tagesregel-Pool dauerhaft dazu, und der Schauplatz wechselt. Zum Pool gehören nur Regeln, die mitten im Lauf greifen.
   - Nach den Wellen 7, 17, 27 … folgt eine kurze Außenmission, eine der fünf aus der Kampagne. Geht die Arche verloren, endet nur die Mission: Es gibt keine Belohnung, und ein Reserveschiff geht verloren.
-  - In der Bestenliste steht der Lauf als „ENDLOS“ in Pink.
+  - In der Bestenliste steht der Lauf als „ENDLOS“ in Pink. Im Pause-Menü stehen die aktiven Regeln.
+- **Bestenliste:** eine eigene Top 10 für jeden Modus: Kampagne, Endlos und Täglich. Umschalten mit „LISTE“ ◀ ▶. Ältere Läufe und die Start-Rivalen stehen in der Endlos-Liste.
+- **Sieg-Bildschirm:** zählt Wellen, Gegner, Bosse, Kette und Trefferquote über die ganze Kampagne.
   - Der tägliche Lauf bleibt wie bisher.
   - Jeder Akt hat einen eigenen Hintergrund (`BackgroundController.SetTheme`): Farben von Nebel und Sternen und ein Wahrzeichen (Ceres, brennende Erde, Mutterschiff).
   - Siehe [docs/CAMPAIGN.md](docs/CAMPAIGN.md).

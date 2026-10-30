@@ -328,6 +328,8 @@ namespace Starfall
             { "HAVEN is burning! Cover the dome!", "HAVEN brennt! Deck die Kuppel!" },
             { "You're trailing sparks – grab a repair!", "Du ziehst Funken hinter dir her – schnapp dir eine Reparatur!" },
             // endless mode
+            { "LIST", "LISTE" },
+            { "ACTIVE RULES", "AKTIVE REGELN" },
             { "ENDLESS", "ENDLOS" },
             { "ENDLESS MODE  ·  LOCKED", "ENDLOS-MODUS  ·  GESPERRT" },
             { "WIN THE CAMPAIGN TO UNLOCK THE ENDLESS MODE", "GEWINNE DIE KAMPAGNE, UM DEN ENDLOS-MODUS FREIZUSCHALTEN" },

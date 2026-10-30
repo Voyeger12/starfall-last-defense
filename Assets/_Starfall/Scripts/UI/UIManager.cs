@@ -239,16 +239,17 @@ namespace Starfall
             return t;
         }
 
-        void Decor(Transform parent, float y, float width, Color c)
+        Image Decor(Transform parent, float y, float width, Color c)
         {
             if (width < 1500f)
             {
                 var mark = UIFactory.Img(parent, db.uiSolid, Theme.A(c, 0.9f));
                 UIFactory.Place(mark.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, y), new Vector2(72, 3));
-                return;
+                return mark;
             }
             var line = UIFactory.Img(parent, db.uiFade, c);
             UIFactory.Place(line.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, y), new Vector2(width, 3));
+            return line;
         }
 
         // ------------------------------------------------------------------ banners
