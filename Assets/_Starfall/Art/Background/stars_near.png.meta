@@ -1,0 +1,1848 @@
+fileFormatVersion: 2
+guid: 01d4b2cc2bb8bc047bf5f16a6d43cdec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8294576708516740067
+    second: stars_near_0
+  - first:
+      213: 6893453260702347261
+    second: stars_near_1
+  - first:
+      213: 3495386816354844834
+    second: stars_near_2
+  - first:
+      213: -7434749614610883222
+    second: stars_near_3
+  - first:
+      213: 2523599082920274617
+    second: stars_near_4
+  - first:
+      213: 8806571079105776785
+    second: stars_near_5
+  - first:
+      213: -8442617821329450462
+    second: stars_near_6
+  - first:
+      213: -8409357037363193685
+    second: stars_near_7
+  - first:
+      213: 755909321930846046
+    second: stars_near_8
+  - first:
+      213: -1764554975792557039
+    second: stars_near_9
+  - first:
+      213: 163977360126113082
+    second: stars_near_10
+  - first:
+      213: -1759764064230420072
+    second: stars_near_11
+  - first:
+      213: 6879559436655872250
+    second: stars_near_12
+  - first:
+      213: -1493684384127063591
+    second: stars_near_13
+  - first:
+      213: 3106735540428262198
+    second: stars_near_14
+  - first:
+      213: 1508353148933243208
+    second: stars_near_15
+  - first:
+      213: 1702434884697826823
+    second: stars_near_16
+  - first:
+      213: 2909931278217321190
+    second: stars_near_17
+  - first:
+      213: -5695199379869743380
+    second: stars_near_18
+  - first:
+      213: -7124772412876945942
+    second: stars_near_19
+  - first:
+      213: 4044869558278710329
+    second: stars_near_20
+  - first:
+      213: 8972700695016287331
+    second: stars_near_21
+  - first:
+      213: -6498722376983470415
+    second: stars_near_22
+  - first:
+      213: -2657176530096147578
+    second: stars_near_23
+  - first:
+      213: -5414514211903164247
+    second: stars_near_24
+  - first:
+      213: -820651829345062464
+    second: stars_near_25
+  - first:
+      213: -2077031788268634331
+    second: stars_near_26
+  - first:
+      213: -196851492284955546
+    second: stars_near_27
+  - first:
+      213: 8808192420722931606
+    second: stars_near_28
+  - first:
+      213: -4368344613803560461
+    second: stars_near_29
+  - first:
+      213: 5634461615659118440
+    second: stars_near_30
+  - first:
+      213: -3043600115884697723
+    second: stars_near_31
+  - first:
+      213: 5736539233658366791
+    second: stars_near_32
+  - first:
+      213: -8293039022215116864
+    second: stars_near_33
+  - first:
+      213: -5078568815160020010
+    second: stars_near_34
+  - first:
+      213: -6480943804244531339
+    second: stars_near_35
+  - first:
+      213: 5211566193266919651
+    second: stars_near_36
+  - first:
+      213: -7442190565940636588
+    second: stars_near_37
+  - first:
+      213: -2355572131364745427
+    second: stars_near_38
+  - first:
+      213: 464705990528228227
+    second: stars_near_39
+  - first:
+      213: 478263865934866501
+    second: stars_near_40
+  - first:
+      213: -3956452388986082668
+    second: stars_near_41
+  - first:
+      213: -6610604250452870533
+    second: stars_near_42
+  - first:
+      213: -8195216015517668611
+    second: stars_near_43
+  - first:
+      213: -4464902295545912550
+    second: stars_near_44
+  - first:
+      213: -2069130256973627667
+    second: stars_near_45
+  - first:
+      213: 1003292479242696376
+    second: stars_near_46
+  - first:
+      213: 3727527070923936748
+    second: stars_near_47
+  - first:
+      213: 415627678799210609
+    second: stars_near_48
+  - first:
+      213: -3563688675073635539
+    second: stars_near_49
+  - first:
+      213: -2119609652443057237
+    second: stars_near_50
+  - first:
+      213: -827656211326056759
+    second: stars_near_51
+  - first:
+      213: -8944438300930128128
+    second: stars_near_52
+  - first:
+      213: -173179822459636278
+    second: stars_near_53
+  - first:
+      213: 6143556915977041540
+    second: stars_near_54
+  - first:
+      213: -5771264259795937339
+    second: stars_near_55
+  - first:
+      213: 835918759597910666
+    second: stars_near_56
+  - first:
+      213: -8250146232411398387
+    second: stars_near_57
+  - first:
+      213: -7535416065618275168
+    second: stars_near_58
+  - first:
+      213: -6465763768377883485
+    second: stars_near_59
+  - first:
+      213: 5562702593559692297
+    second: stars_near_60
+  - first:
+      213: 6026809588076912645
+    second: stars_near_61
+  - first:
+      213: 3561247729604172766
+    second: stars_near_62
+  - first:
+      213: -9045128538243851068
+    second: stars_near_63
+  - first:
+      213: -2463044287811100676
+    second: stars_near_64
+  - first:
+      213: -6979764846130909134
+    second: stars_near_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stars_near_0
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 984
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb7e51e1914c1370800000000000000
+      internalID: 8294576708516740067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_1
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 966
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffebefa7377aaf50800000000000000
+      internalID: 6893453260702347261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_2
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 989
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a00a654acb128030800000000000000
+      internalID: 3495386816354844834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 960
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d5523dd9672d890800000000000000
+      internalID: -7434749614610883222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_4
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 961
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bae6fcceff950320800000000000000
+      internalID: 2523599082920274617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_5
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 932
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c045bbcb9373a70800000000000000
+      internalID: 8806571079105776785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_6
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 942
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a964982dbc5da80800000000000000
+      internalID: -8442617821329450462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_7
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 871
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba819864456fb4b80800000000000000
+      internalID: -8409357037363193685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_8
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 872
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f2818f5878d7a00800000000000000
+      internalID: 755909321930846046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_9
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 843
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1149c39399a0387e0800000000000000
+      internalID: -1764554975792557039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_10
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 863
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35f58d4a80964200800000000000000
+      internalID: 163977360126113082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_11
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 786
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8915c0f38ef0497e0800000000000000
+      internalID: -1759764064230420072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_12
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 804
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af84f01bbda197f50800000000000000
+      internalID: 6879559436655872250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_13
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 796
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9ee8d67fd554be0800000000000000
+      internalID: -1493684384127063591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_14
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 818
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bce4a83875d1b20800000000000000
+      internalID: 3106735540428262198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_15
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 751
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8410206823fbee410800000000000000
+      internalID: 1508353148933243208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_16
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 782
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706a5abf18340a710800000000000000
+      internalID: 1702434884697826823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_17
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 743
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea11fe7417226820800000000000000
+      internalID: 2909931278217321190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_18
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 733
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6c6d5a65696f0b0800000000000000
+      internalID: -5695199379869743380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_19
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 729
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae587f83d39bf1d90800000000000000
+      internalID: -7124772412876945942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_20
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 678
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9346effbe63422830800000000000000
+      internalID: 4044869558278710329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 683
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ca8522ebf658c70800000000000000
+      internalID: 8972700695016287331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_22
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 693
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be940a0e66efc5a0800000000000000
+      internalID: -6498722376983470415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_23
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 680
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6833d123600df1bd0800000000000000
+      internalID: -2657176530096147578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_24
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 674
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a03538f208cbd4b0800000000000000
+      internalID: -5414514211903164247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_25
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 602
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1fc9b52857c94f0800000000000000
+      internalID: -820651829345062464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_26
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 557
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fbd09d796ec23e0800000000000000
+      internalID: -2077031788268634331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_27
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66489d85c94a44df0800000000000000
+      internalID: -196851492284955546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_28
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 533
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6977a7eb65cfc3a70800000000000000
+      internalID: 8808192420722931606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_29
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 543
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f17fbdd7b58063c0800000000000000
+      internalID: -4368344613803560461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_30
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 545
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f6fed9cf0a13e40800000000000000
+      internalID: 5634461615659118440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_31
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 560
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587da5ef1d5f2c5d0800000000000000
+      internalID: -3043600115884697723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_32
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 519
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b6c4e1a084c9f40800000000000000
+      internalID: 5736539233658366791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_33
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 477
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c74a6c92f439ec80800000000000000
+      internalID: -8293039022215116864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_34
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 471
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3b20de19c4589b0800000000000000
+      internalID: -5078568815160020010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_35
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 481
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5776cb292ff0f06a0800000000000000
+      internalID: -6480943804244531339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_36
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 422
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e80c1937d3335840800000000000000
+      internalID: 5211566193266919651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_37
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 429
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45458565c1708b890800000000000000
+      internalID: -7442190565940636588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_38
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 424
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc13b70a35f4fd0800000000000000
+      internalID: -2355572131364745427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_39
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 383
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b5e62e2a7f27600800000000000000
+      internalID: 464705990528228227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_40
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 402
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548e3fdb37223a600800000000000000
+      internalID: 478263865934866501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 361
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a2dbfa38bd719c0800000000000000
+      internalID: -3956452388986082668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_42
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 356
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ab11d657a6244a0800000000000000
+      internalID: -6610604250452870533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_43
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 351
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa2a79347eb44e80800000000000000
+      internalID: -8195216015517668611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_44
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 306
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13e82da40b7902c0800000000000000
+      internalID: -4464902295545912550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_45
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 320
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deef2177ef8f843e0800000000000000
+      internalID: -2069130256973627667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_46
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 285
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6f417b1396ced00800000000000000
+      internalID: 1003292479242696376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_47
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 291
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3d2192f16dab330800000000000000
+      internalID: 3727527070923936748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_48
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 283
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178a5a9fb2b94c500800000000000000
+      internalID: 415627678799210609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_49
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 234
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b4720080c3b8ec0800000000000000
+      internalID: -3563688675073635539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_50
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 263
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba374a35042a592e0800000000000000
+      internalID: -2119609652443057237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_51
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 209
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6c3c79f039384f0800000000000000
+      internalID: -827656211326056759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_52
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 221
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00749a541c8fed380800000000000000
+      internalID: -8944438300930128128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_53
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 228
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac537087eddb89df0800000000000000
+      internalID: -173179822459636278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_54
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 177
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486b432177c424550800000000000000
+      internalID: 6143556915977041540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_55
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 156
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c794f1bbb958efa0800000000000000
+      internalID: -5771264259795937339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_56
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 189
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a2be6dea7c99b00800000000000000
+      internalID: 835918759597910666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_57
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 183
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f571876b7918d80800000000000000
+      internalID: -8250146232411398387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_58
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 117
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a41d0e3303dc6790800000000000000
+      internalID: -7535416065618275168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_59
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 138
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4ce381c1ef446a0800000000000000
+      internalID: -6465763768377883485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_60
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 108
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90405405980b23d40800000000000000
+      internalID: 5562702593559692297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_61
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 12
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5002e32936783a350800000000000000
+      internalID: 6026809588076912645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_62
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 84
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb193811f71c6130800000000000000
+      internalID: 3561247729604172766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_63
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 54
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc1a32848f397280800000000000000
+      internalID: -9045128538243851068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_64
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 98
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffd6fe154281ddd0800000000000000
+      internalID: -2463044287811100676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stars_near_65
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 0
+        width: 119
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230bb925ad4e22f90800000000000000
+      internalID: -6979764846130909134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stars_near_0: 8294576708516740067
+      stars_near_1: 6893453260702347261
+      stars_near_10: 163977360126113082
+      stars_near_11: -1759764064230420072
+      stars_near_12: 6879559436655872250
+      stars_near_13: -1493684384127063591
+      stars_near_14: 3106735540428262198
+      stars_near_15: 1508353148933243208
+      stars_near_16: 1702434884697826823
+      stars_near_17: 2909931278217321190
+      stars_near_18: -5695199379869743380
+      stars_near_19: -7124772412876945942
+      stars_near_2: 3495386816354844834
+      stars_near_20: 4044869558278710329
+      stars_near_21: 8972700695016287331
+      stars_near_22: -6498722376983470415
+      stars_near_23: -2657176530096147578
+      stars_near_24: -5414514211903164247
+      stars_near_25: -820651829345062464
+      stars_near_26: -2077031788268634331
+      stars_near_27: -196851492284955546
+      stars_near_28: 8808192420722931606
+      stars_near_29: -4368344613803560461
+      stars_near_3: -7434749614610883222
+      stars_near_30: 5634461615659118440
+      stars_near_31: -3043600115884697723
+      stars_near_32: 5736539233658366791
+      stars_near_33: -8293039022215116864
+      stars_near_34: -5078568815160020010
+      stars_near_35: -6480943804244531339
+      stars_near_36: 5211566193266919651
+      stars_near_37: -7442190565940636588
+      stars_near_38: -2355572131364745427
+      stars_near_39: 464705990528228227
+      stars_near_4: 2523599082920274617
+      stars_near_40: 478263865934866501
+      stars_near_41: -3956452388986082668
+      stars_near_42: -6610604250452870533
+      stars_near_43: -8195216015517668611
+      stars_near_44: -4464902295545912550
+      stars_near_45: -2069130256973627667
+      stars_near_46: 1003292479242696376
+      stars_near_47: 3727527070923936748
+      stars_near_48: 415627678799210609
+      stars_near_49: -3563688675073635539
+      stars_near_5: 8806571079105776785
+      stars_near_50: -2119609652443057237
+      stars_near_51: -827656211326056759
+      stars_near_52: -8944438300930128128
+      stars_near_53: -173179822459636278
+      stars_near_54: 6143556915977041540
+      stars_near_55: -5771264259795937339
+      stars_near_56: 835918759597910666
+      stars_near_57: -8250146232411398387
+      stars_near_58: -7535416065618275168
+      stars_near_59: -6465763768377883485
+      stars_near_6: -8442617821329450462
+      stars_near_60: 5562702593559692297
+      stars_near_61: 6026809588076912645
+      stars_near_62: 3561247729604172766
+      stars_near_63: -9045128538243851068
+      stars_near_64: -2463044287811100676
+      stars_near_65: -6979764846130909134
+      stars_near_7: -8409357037363193685
+      stars_near_8: 755909321930846046
+      stars_near_9: -1764554975792557039
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

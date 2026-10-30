@@ -1,0 +1,1227 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99af9bd7e488cc14995eb0b847c5f148, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Starfall.GameDatabase
+  player:
+    lives: 3
+    hullPerLife: 3
+    maxSpeed: 13
+    acceleration: 95
+    deceleration: 120
+    hitRadius: 0.28
+    invulnerableTime: 1.6
+    respawnDelay: 1.8
+    dashDistance: 4.2
+    dashDuration: 0.14
+    dashCooldown: 1.1
+    extraLifeScore: 60000
+  weapons:
+    pulseInterval: 0.12
+    pulseSpeed: 27
+    pulseDamage: 1
+    spreadInterval: 0.19
+    spreadSpeed: 23
+    spreadDamage: 1
+    spreadDuration: 14
+    laserDps: 24
+    laserDuration: 8
+    laserWidth: 0.42
+    overdriveDuration: 10
+    overdriveFireMultiplier: 0.45
+    shieldHits: 3
+    shieldDuration: 20
+    novaDamage: 12
+  waveSet: {fileID: 11400000, guid: 9b99780329ac6c44f947fcee5d4abeae, type: 2}
+  playerPrefab: {fileID: 9068114194914601796, guid: 984da90eb6d18ed4ab9cf8ffbeccff8e, type: 3}
+  enemyPrefab: {fileID: 1112153800690531806, guid: 31e482e9ac5823b4d80746528f5e46b4, type: 3}
+  bossPrefab: {fileID: 229506253549994778, guid: 28ebeeacde56d79499a11a31c5ed5e00, type: 3}
+  projectilePrefab: {fileID: 5254027247354693270, guid: ba5d8f47c1be42f40b51771c37cf8276, type: 3}
+  powerUpPrefab: {fileID: 6110963708118889742, guid: c2c25c31c5dea444c8a00e88f8e5b7a1, type: 3}
+  scout: {fileID: 11400000, guid: a0d4f9595a3ebcf40a1d10c1c71a724a, type: 2}
+  assault: {fileID: 11400000, guid: 570b4c473a1951f49a29bda60aa2d786, type: 2}
+  destroyer: {fileID: 11400000, guid: dac21e09d0c00634d9fe4fd2aa61bf40, type: 2}
+  kamikaze: {fileID: 11400000, guid: 1b5fab8d3d068c94d8f17a96acaf7483, type: 2}
+  elite: {fileID: 11400000, guid: 88aecaaa9731b5649849060c9b3d370d, type: 2}
+  asteroid: {fileID: 11400000, guid: 1665b6c9e789f924aa2d11ea9e6d0647, type: 2}
+  drone: {fileID: 11400000, guid: 9915abefe96e6e647aafcd72ded1ac01, type: 2}
+  warden: {fileID: 11400000, guid: af7c8cb0c7bf53446814a34de68724d5, type: 2}
+  generator: {fileID: 11400000, guid: 0e29d27c38dfcce4a805d17be8838bf9, type: 2}
+  mine: {fileID: 11400000, guid: 0825e603f859b0a4891f9e8963c22ef2, type: 2}
+  bomb: {fileID: 11400000, guid: 269e80d8e4255b04cb90675c23f48078, type: 2}
+  sac: {fileID: 11400000, guid: 36c9bb229d6d229429f2daec0b818985, type: 2}
+  minelayer: {fileID: 11400000, guid: 7f5bc1be3795984459c49ccbdd3091f6, type: 2}
+  sniper: {fileID: 11400000, guid: f947cc3fda5bf8a4ea202ee29f1674dc, type: 2}
+  carrier: {fileID: 11400000, guid: b9558db4334e0cf4b94191a541275281, type: 2}
+  breaker: {fileID: 11400000, guid: c9c7ee0cfeeae5049838fc0650b4f1ba, type: 2}
+  hangarGate: {fileID: 11400000, guid: 4e135856328fa2244972e8434eab7c67, type: 2}
+  bossMothership:
+  - {fileID: 21300000, guid: 110cbecfb76cf2e42bce4390458e7b36, type: 3}
+  - {fileID: 21300000, guid: febfb42760913f841b5598c87fb92281, type: 3}
+  musicEnding: {fileID: 8300000, guid: 4065ca7af94e1264ea72222c9811f12c, type: 3}
+  colonySprites:
+  - {fileID: 21300000, guid: f2c50ddafc816274db19a075f5fb0122, type: 3}
+  - {fileID: 21300000, guid: 5d1618be580aa3342a7385d0d9d162a5, type: 3}
+  - {fileID: 21300000, guid: fa51d11d98e2df646afbaa9f1e1e08d1, type: 3}
+  - {fileID: 21300000, guid: 2f6a260395d17d0428a5ee8858277750, type: 3}
+  - {fileID: 21300000, guid: 20712469896efc246ba37612c33e224c, type: 3}
+  - {fileID: 21300000, guid: 0acee0ac2d5f1734f9f5ee064aa1180e, type: 3}
+  - {fileID: 21300000, guid: 1ee00bbe51a1c494985eb399b4487a47, type: 3}
+  - {fileID: 21300000, guid: 8f37c5e99ae51c7489f4532ec3cfbf4f, type: 3}
+  - {fileID: 21300000, guid: cc822995ada5e72479fd23409ac3726f, type: 3}
+  - {fileID: 21300000, guid: 8007b93830cfe48469cc3d1d17126571, type: 3}
+  tuning: {fileID: 11400000, guid: 81fad4e57aa18c04a9ce7a7a8d21cb26, type: 2}
+  bossSprites:
+  - {fileID: 21300000, guid: acb7e4ffb4955bb48aaddd279eef422b, type: 3}
+  - {fileID: 21300000, guid: 3425e520a1ba8d346b10bb91f38cb3ba, type: 3}
+  - {fileID: 21300000, guid: a561bb109706c1749b68d4289ff258ef, type: 3}
+  - {fileID: 21300000, guid: 99f8181919f80d74096498a96bb8a02c, type: 3}
+  - {fileID: 21300000, guid: 9ad2ca20bb614b641b59a4516f9a5027, type: 3}
+  - {fileID: 21300000, guid: 6375d7797b0ba1646841bdc8dc90af55, type: 3}
+  - {fileID: 21300000, guid: be87bbf1205d93c4a8bdfd1212cbb0f8, type: 3}
+  - {fileID: 21300000, guid: ab30d7cb829c4e44ca8aeec48f95494f, type: 3}
+  - {fileID: 21300000, guid: 10449458252647f4f9aaf3374ad86996, type: 3}
+  - {fileID: 21300000, guid: 714c1539f42a74c44bb3f3e1c9689d2a, type: 3}
+  - {fileID: 21300000, guid: cbca8bab31a2ad940919ba332f8af194, type: 3}
+  - {fileID: 21300000, guid: d88e9f20fd291044b81b52bf5dac0c42, type: 3}
+  - {fileID: 21300000, guid: 600d3af36916ea743b37f0d43d32a2f0, type: 3}
+  - {fileID: 21300000, guid: 1907dbaee8246024c984c1a4d56452d1, type: 3}
+  - {fileID: 21300000, guid: aa005e0382c4e934193db68b30e52bfb, type: 3}
+  - {fileID: 21300000, guid: edef19e5b511924419b0a3a4edada2e8, type: 3}
+  - {fileID: 21300000, guid: 20bd9ced9390d684e956901e1a79e49f, type: 3}
+  - {fileID: 21300000, guid: afcbc869c6ba27b41b1606638227c62d, type: 3}
+  - {fileID: 21300000, guid: a8f018be91bf06e4792bab90264b419d, type: 3}
+  - {fileID: 21300000, guid: e9d7f50a7e2102246ae320a2934815d5, type: 3}
+  asteroidSprites:
+  - {fileID: 21300000, guid: 666bf37f317c48c4f9cd91307a4728ed, type: 3}
+  - {fileID: 21300000, guid: 7c0ecd2a281bbc948b36e1f0186a0710, type: 3}
+  boltPlayer: {fileID: 21300000, guid: 69c7af9298821af468f7ae4a84474cbb, type: 3}
+  boltSpread: {fileID: 21300000, guid: ce7932f1ee139f843a5fca0686bf2a26, type: 3}
+  boltEnemy: {fileID: 21300000, guid: fe657e7d9d8091b4dbb02a6467bc74dc, type: 3}
+  orbOrange: {fileID: 21300000, guid: 9fda153b597bcc94fa0fcbc8950aa5e8, type: 3}
+  orbMagenta: {fileID: 21300000, guid: 0ae4811b0d5d6f54c80e8d0a49c6564a, type: 3}
+  orbViolet: {fileID: 21300000, guid: 4762df2671179d2478fe6042ed3f07d2, type: 3}
+  orbGold: {fileID: 21300000, guid: 6a7b670a0262c6f458f2eb3a4e0a98a2, type: 3}
+  beamPlayer: {fileID: 21300000, guid: 13575220061df3f48a868d4f89e5287d, type: 3}
+  beamBoss: {fileID: 21300000, guid: 70f572dd008090249864be1e97325c6b, type: 3}
+  boltNeedle: {fileID: 21300000, guid: ec2f9e5b303a08947950b05735e21aa7, type: 3}
+  boltRail: {fileID: 21300000, guid: b9f231a34f9af8f4795e5e22985e5ae0, type: 3}
+  boltCannon: {fileID: 21300000, guid: e93dcb499f45ac4448379893ff62df17, type: 3}
+  shellHeavy: {fileID: 21300000, guid: 3c6af8b681134bd47aabe101e784e913, type: 3}
+  boltBroadside: {fileID: 21300000, guid: a81416b819aba1d4c94f23403082aac5, type: 3}
+  glow: {fileID: 21300000, guid: 1fdd86025b2091145a17e83c583151fb, type: 3}
+  soft: {fileID: 21300000, guid: 76c685558b684964fbb1729ec2fcef42, type: 3}
+  ring: {fileID: 21300000, guid: 15de8aecab68d6a40b8250fcd882598b, type: 3}
+  line: {fileID: 21300000, guid: 781098b6fc2791d4f9af2e89c174de89, type: 3}
+  flame: {fileID: 21300000, guid: 3b65f88220d8a9d4d842c711246950ad, type: 3}
+  shield: {fileID: 21300000, guid: 23d0be9698bd0a048b6fee1ba37dd025, type: 3}
+  texSoft: {fileID: 2800000, guid: 76c685558b684964fbb1729ec2fcef42, type: 3}
+  texGlow: {fileID: 2800000, guid: 1fdd86025b2091145a17e83c583151fb, type: 3}
+  texSpark: {fileID: 2800000, guid: 3394011d4a50ed344a7f255f17c603f2, type: 3}
+  texRing: {fileID: 2800000, guid: 15de8aecab68d6a40b8250fcd882598b, type: 3}
+  texFlare: {fileID: 2800000, guid: 73a074a5d8bb64c439c649bf18ce7df2, type: 3}
+  texSmoke: {fileID: 2800000, guid: 847e9ac4cab12bd48957371e9a447992, type: 3}
+  texShard: {fileID: 2800000, guid: f58910bdb56ce6a4098ed2d1ee66e8d1, type: 3}
+  nebulaBase: {fileID: 2800000, guid: ac5a85bb7b598cb4b838b190c96a5615, type: 3}
+  nebulaWisps: {fileID: 2800000, guid: 00028126d8113074d8e09dcb04e0a465, type: 3}
+  starsFar: {fileID: 2800000, guid: 952d23fb5233f384ab18e60443cc437b, type: 3}
+  starsMid: {fileID: 2800000, guid: d4685ab300b33a241b4bc77c27423118, type: 3}
+  starsNear: {fileID: 2800000, guid: 01d4b2cc2bb8bc047bf5f16a6d43cdec, type: 3}
+  planetGas: {fileID: 21300000, guid: 739750fbf22126a4a9a4cb66a3f97db0, type: 3}
+  planetMoon: {fileID: 21300000, guid: 4bde26a369626f6488b287e48402c2a1, type: 3}
+  uiPanel: {fileID: 21300000, guid: f66bcb0a64fd3de47b9d4802b42f2602, type: 3}
+  uiButton: {fileID: 21300000, guid: aaeb7d21a0787f14aa3ece48d5798ba3, type: 3}
+  uiSolid: {fileID: 21300000, guid: 3d9ed8391d7beb44d92f772083c01763, type: 3}
+  uiFade: {fileID: 21300000, guid: cdbfa61a8a6153f4094989cebff37ffe, type: 3}
+  uiPip: {fileID: 21300000, guid: 25d1dd8f6160cd34090a4826e39dd24d, type: 3}
+  uiBar: {fileID: 21300000, guid: 4910bdd44098a1e459941e9c461dd07e, type: 3}
+  uiScanline: {fileID: 21300000, guid: 14d11d922fae6ee4581294202ae08fc4, type: 3}
+  lifeIcon: {fileID: 21300000, guid: 8ade6b69d6af88f48ae3f5d146da1fb2, type: 3}
+  powerUps:
+  - type: 0
+    icon: {fileID: 21300000, guid: ac815d6d6b6bb8541823fa695552c44e, type: 3}
+    color: {r: 0.75, g: 0.45, b: 1, a: 1}
+    label: SPREAD SHOT
+  - type: 1
+    icon: {fileID: 21300000, guid: d3356037d1063044ab799c871aeb026c, type: 3}
+    color: {r: 0.2, g: 0.85, b: 1, a: 1}
+    label: LASER BEAM
+  - type: 2
+    icon: {fileID: 21300000, guid: fdb01671b1faaf846bdc49b865b2abd0, type: 3}
+    color: {r: 1, g: 0.6, b: 0.15, a: 1}
+    label: PLASMA OVERDRIVE
+  - type: 3
+    icon: {fileID: 21300000, guid: 85722d11ba728844f88dc70865c987d9, type: 3}
+    color: {r: 0.3, g: 1, b: 0.7, a: 1}
+    label: ENERGY SHIELD
+  - type: 4
+    icon: {fileID: 21300000, guid: f8197b5093fb3044a9c2a957a4bf1be3, type: 3}
+    color: {r: 1, g: 0.35, b: 0.55, a: 1}
+    label: HULL REPAIR
+  - type: 5
+    icon: {fileID: 21300000, guid: 94dc8aa5bc0b063449cd70cde9913b3b, type: 3}
+    color: {r: 1, g: 0.95, b: 0.45, a: 1}
+    label: NOVA BOMB
+  - type: 6
+    icon: {fileID: 21300000, guid: 243fa0a97ad897f4d99d84e6927b90b4, type: 3}
+    color: {r: 0.35, g: 0.95, b: 1, a: 1}
+    label: GRID CELL
+  city: {fileID: 21300000, guid: 91b7de6eed19d484d92f98bbcce2004e, type: 3}
+  gridSegment: {fileID: 21300000, guid: 3a4f4046c5838c34eadcd1d566cddd18, type: 3}
+  dome: {fileID: 21300000, guid: cc4768109b25241448367632d2e66b70, type: 3}
+  orbContrast: {fileID: 21300000, guid: e6fcc01bc5a7a9240bbe0c29f565f476, type: 3}
+  missile: {fileID: 21300000, guid: eaa7e19647397914582c170c3a8a8288, type: 3}
+  fontRegular: {fileID: 12800000, guid: 6e547716449f2224ab669abd813e7cd0, type: 3}
+  fontSemiBold: {fileID: 12800000, guid: ca9d0f60e9ae66345b0162eb5fba6acb, type: 3}
+  fontBold: {fileID: 12800000, guid: 04da3bcfd770def4e996b311654c84da, type: 3}
+  menuSprites:
+  - {fileID: 21300000, guid: 169d58985f0b3534a8a653cd720f6c1e, type: 3}
+  - {fileID: 21300000, guid: e965ba85537429345b45f47cd8bbdd5f, type: 3}
+  - {fileID: 21300000, guid: 6f9c2b013db3b41478b6406ba1850844, type: 3}
+  - {fileID: 21300000, guid: ce9a7ea9cb07b6448a825c9b11f6f378, type: 3}
+  - {fileID: 21300000, guid: 8868f24eb5dcb734abacf00c8953a96f, type: 3}
+  - {fileID: 21300000, guid: 4192c4a0f097a6840bfa6b3fe1b52b29, type: 3}
+  - {fileID: 21300000, guid: f2f62f814d9f9d849b410ef8ad8af4e0, type: 3}
+  - {fileID: 21300000, guid: 89bd16a7062807c4d9cec2ebe1d654b9, type: 3}
+  - {fileID: 21300000, guid: f0900d51ccecf6f4babc53df305734c7, type: 3}
+  - {fileID: 21300000, guid: bf60b6a609061b148a87b7694c9ca1bd, type: 3}
+  - {fileID: 21300000, guid: 6d67898c1c2c11e40859064161b09355, type: 3}
+  - {fileID: 21300000, guid: c39751f4f733e7f4db8b799c24bdc014, type: 3}
+  - {fileID: 21300000, guid: 25a5acb49252a3e4c830027bad49cfe5, type: 3}
+  - {fileID: 21300000, guid: f49cf6f476546a4449b79f5e74e398f7, type: 3}
+  - {fileID: 21300000, guid: 8d4234347404fda4a8d1f882c9fe8bc2, type: 3}
+  - {fileID: 21300000, guid: 150be3758b07dc945ac4bca72ed995d2, type: 3}
+  - {fileID: 21300000, guid: 1df299207b8f8db4f8e46ad290a21286, type: 3}
+  - {fileID: 21300000, guid: 7cb5daf32daeb254493c9f296a3528d6, type: 3}
+  - {fileID: 21300000, guid: cc4356b951b463f43a562cd075b83af5, type: 3}
+  - {fileID: 21300000, guid: e22731028d951de48b16807d29062d24, type: 3}
+  - {fileID: 21300000, guid: 41365c54f97afc8449c43ebeca38446b, type: 3}
+  - {fileID: 21300000, guid: 418d57eebe49ca3459b4d08268e9a521, type: 3}
+  - {fileID: 21300000, guid: ed2ce6f170b965b4189633e2df523bfa, type: 3}
+  - {fileID: 21300000, guid: d9fb6109a3f3afc4690cb00afb8a174f, type: 3}
+  - {fileID: 21300000, guid: 40835ba4aaa35754a8c9d556c77c4616, type: 3}
+  - {fileID: 21300000, guid: d1166ba52e7edd94695064296744bf3f, type: 3}
+  - {fileID: 21300000, guid: 87c4c39c6ebc46748925d48ebcabd75b, type: 3}
+  - {fileID: 21300000, guid: 5da77c7fa314bc34e9b797893eb1acb3, type: 3}
+  - {fileID: 21300000, guid: c29dbdd7ca2a5404293cb457f31435b8, type: 3}
+  - {fileID: 21300000, guid: d1ea45a6fd4e6e44da9ff6c75a718432, type: 3}
+  - {fileID: 21300000, guid: c181f9eba5b2ca548a7c91b3201b6387, type: 3}
+  - {fileID: 21300000, guid: 523c54685cd5c0e49b20b80d38ca9bb9, type: 3}
+  - {fileID: 21300000, guid: 13c3beb9143a26744b45dd8681805eee, type: 3}
+  - {fileID: 21300000, guid: 9c0808ea1adc0324ab5964d164eabaeb, type: 3}
+  - {fileID: 21300000, guid: 5845098e17caab747986d791e1e7e6dd, type: 3}
+  - {fileID: 21300000, guid: 84ad971b48387ee42958fdce386abf74, type: 3}
+  - {fileID: 21300000, guid: 696588be761c90d42b0c0133ed578392, type: 3}
+  - {fileID: 21300000, guid: f5b21e2dcffc65d439240fcc59b70814, type: 3}
+  - {fileID: 21300000, guid: d003f4ebca1a97f4792fba3974896698, type: 3}
+  - {fileID: 21300000, guid: 8983ce89e6a9d82468e1c405e6b398b3, type: 3}
+  - {fileID: 21300000, guid: 3788d3c17be5ece4a8d926406adfcabb, type: 3}
+  - {fileID: 21300000, guid: e1c0c5e25ff77ef48932e26def4203cd, type: 3}
+  - {fileID: 21300000, guid: bbba4c7a875a26f43ac1d15d0f567867, type: 3}
+  - {fileID: 21300000, guid: 91a616e28fa75804ba012827b4b48409, type: 3}
+  - {fileID: 21300000, guid: 0d541779ac0563a4fb1312b264966f2e, type: 3}
+  - {fileID: 21300000, guid: d8b5b22ea3557c44e8d77bdba9834913, type: 3}
+  - {fileID: 21300000, guid: 9b4b94afaa8c5e24bad3421668946ab3, type: 3}
+  - {fileID: 21300000, guid: fffd0bab42b019448a37c6cc173c6000, type: 3}
+  - {fileID: 21300000, guid: aa813e590f004814d9898e8683c51477, type: 3}
+  - {fileID: 21300000, guid: 66a3cf7ae6432294c8ab23473be8870a, type: 3}
+  - {fileID: 21300000, guid: 8dd15b81ff3677644b3c1b24e12e0bc8, type: 3}
+  - {fileID: 21300000, guid: f526ce78cb6073d4a9aa592dc0ae8c56, type: 3}
+  - {fileID: 21300000, guid: db2d2a936a894cb498f2d7254d17cc2c, type: 3}
+  - {fileID: 21300000, guid: 069a2de2b1b42f74bb666475cdaab9c3, type: 3}
+  - {fileID: 21300000, guid: 0b117b3a219a8dc4685ea643ed613f5e, type: 3}
+  - {fileID: 21300000, guid: 1e620cf96a2fd904bb68f8849544d6d3, type: 3}
+  - {fileID: 21300000, guid: 78e391b880c771d4fb973719494b328d, type: 3}
+  - {fileID: 21300000, guid: 59519a3a1f14a364291fecc46f050ee9, type: 3}
+  - {fileID: 21300000, guid: 04ab243e9c9782544b890af9b31d53c0, type: 3}
+  - {fileID: 21300000, guid: 0c77c1f3b1f2487429813f53c01a0204, type: 3}
+  - {fileID: 21300000, guid: 7e0a78683b483ff48b76abd3e45894fe, type: 3}
+  - {fileID: 21300000, guid: c37fbbbda83f1d54492961f482c7d41c, type: 3}
+  - {fileID: 21300000, guid: 61fca339bf564544c9578dfc78e73d8d, type: 3}
+  - {fileID: 21300000, guid: 71079d11b7097644b9b51caba83d18b0, type: 3}
+  - {fileID: 21300000, guid: 1cf68dea1d3403f49ba3edd369bd9fa2, type: 3}
+  - {fileID: 21300000, guid: 9fff7a336b716614ab11c52d54d7b818, type: 3}
+  - {fileID: 21300000, guid: 6435f624ede05e246b1e17bd47267317, type: 3}
+  - {fileID: 21300000, guid: 49ecb8980243f7b43862e54b54c70a54, type: 3}
+  - {fileID: 21300000, guid: cb619e4e33b7441439826a83f3bfd33b, type: 3}
+  - {fileID: 21300000, guid: 777828ce2e2ec8646b59a25888d89345, type: 3}
+  - {fileID: 21300000, guid: 9418c877b226a9044aa1c49e48eeafda, type: 3}
+  - {fileID: 21300000, guid: 42aec03080ab7b542b30fd0fea9b4831, type: 3}
+  - {fileID: 21300000, guid: b27aeeba628f53e428add247dbdf8a9d, type: 3}
+  - {fileID: 21300000, guid: de00742326379c847a854c78adecf867, type: 3}
+  - {fileID: 21300000, guid: 10ba157c0ae3863498c4b39deeb55445, type: 3}
+  - {fileID: 21300000, guid: 8aee066ce73c211479ed20ad690f83d3, type: 3}
+  - {fileID: 21300000, guid: b46780e718d58ab4b80b41637394538e, type: 3}
+  - {fileID: 21300000, guid: c83e0880c9145f249b313716059fdce6, type: 3}
+  - {fileID: 21300000, guid: e134e5d2fb95f0c43adb9aad93fdaf79, type: 3}
+  - {fileID: 21300000, guid: 793a703e2726a49429925c12f184664e, type: 3}
+  - {fileID: 21300000, guid: f6225f072ad7e0c458d4dfe71c7d65fa, type: 3}
+  - {fileID: 21300000, guid: c39fc5f7da431cf4390090f74b05698e, type: 3}
+  - {fileID: 21300000, guid: ba46a240da185ec43a49724eab3db07a, type: 3}
+  - {fileID: 21300000, guid: a4efc6cc6e2b6e34ca90481a01fca104, type: 3}
+  - {fileID: 21300000, guid: a427842c4c6e49c4497201b0e6055b61, type: 3}
+  - {fileID: 21300000, guid: d37b825930a631b4b8998d5c676d1b3e, type: 3}
+  - {fileID: 21300000, guid: 778efb4375e48bd4d9463409daa1e2dc, type: 3}
+  - {fileID: 21300000, guid: 9cda496c78b5b5a4f9bde57a4cd789bc, type: 3}
+  - {fileID: 21300000, guid: 9127d91103e9eec4bb04f0683381d3c5, type: 3}
+  - {fileID: 21300000, guid: c62dcf9ee740c1c4ebaaa9f5ba691fc9, type: 3}
+  - {fileID: 21300000, guid: feba6e3c4d16ac747a35ced0de6e9f51, type: 3}
+  - {fileID: 21300000, guid: 30fe1eb722f01c841add70c2e128f515, type: 3}
+  - {fileID: 21300000, guid: 17a16a9d8b2b8cb48a1b0b85f069e0d1, type: 3}
+  - {fileID: 21300000, guid: b5a91d78d9c10e842955c6b79d58ab2e, type: 3}
+  - {fileID: 21300000, guid: b5784e1059be5534caba8712da89d144, type: 3}
+  ships:
+  - name: AEGIS-7
+    description: Balanced interceptor. The pride of the fleet.
+    cost: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 13
+    hull: 3
+    dashCooldown: 1.1
+    fireRate: 1
+    damage: 1
+    startShield: 0
+    shipClass: 0
+    role: INTERCEPTOR
+    sprite: {fileID: 21300000, guid: 8ade6b69d6af88f48ae3f5d146da1fb2, type: 3}
+    visualScale: 1
+    hitRadius: 0.28
+    weapon: 0
+    innateMissiles: 0
+    magnetBonus: 1
+    powerDuration: 1
+    engines:
+    - {x: 0.5, y: 0.915}
+    - {x: 0.355, y: 0.915}
+    - {x: 0.645, y: 0.915}
+  - name: VALKYRIE
+    description: Fast and fragile. A storm of needle rounds.
+    cost: 1500
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 15.5
+    hull: 2
+    dashCooldown: 0.75
+    fireRate: 1
+    damage: 1
+    startShield: 0
+    shipClass: 0
+    role: STRIKE FIGHTER
+    sprite: {fileID: 21300000, guid: 7853a1b4fe22fe248aad3d4ae7a6c1c8, type: 3}
+    visualScale: 1
+    hitRadius: 0.25
+    weapon: 1
+    innateMissiles: 0
+    magnetBonus: 1
+    powerDuration: 1
+    engines:
+    - {x: 0.5, y: 0.92}
+  - name: WRAITH
+    description: Phase dash every 0.6 s. The railgun pierces two targets.
+    cost: 2400
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 14
+    hull: 3
+    dashCooldown: 0.6
+    fireRate: 1
+    damage: 1
+    startShield: 0
+    shipClass: 0
+    role: STEALTH INTERCEPTOR
+    sprite: {fileID: 21300000, guid: 153cf6d2900557d4698a174b6868e77f, type: 3}
+    visualScale: 1
+    hitRadius: 0.27
+    weapon: 2
+    innateMissiles: 0
+    magnetBonus: 1
+    powerDuration: 1
+    engines:
+    - {x: 0.58, y: 0.86}
+    - {x: 0.42, y: 0.86}
+  - name: BASTION
+    description: Heavy armour, starts with a shield. Slow but deadly.
+    cost: 2800
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 11.5
+    hull: 4
+    dashCooldown: 1.3
+    fireRate: 0.9
+    damage: 1.25
+    startShield: 1
+    shipClass: 1
+    role: ARMORED TRANSPORT
+    sprite: {fileID: 21300000, guid: cb4a8eef48d6569418a9bc789f2fcefd, type: 3}
+    visualScale: 1
+    hitRadius: 0.33
+    weapon: 0
+    innateMissiles: 0
+    magnetBonus: 1.3
+    powerDuration: 1.2
+    engines:
+    - {x: 0.79, y: 0.81}
+    - {x: 0.21, y: 0.81}
+    - {x: 0.56, y: 0.94}
+    - {x: 0.44, y: 0.94}
+  - name: KODIAK
+    description: 'Huge cargo bay: bigger pickup radius, power-ups last 40% longer.'
+    cost: 3800
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 11
+    hull: 5
+    dashCooldown: 1.4
+    fireRate: 1
+    damage: 1
+    startShield: 0
+    shipClass: 1
+    role: CARGO HAULER
+    sprite: {fileID: 21300000, guid: 16ae412e514bf8a41bc73f119ab352db, type: 3}
+    visualScale: 1
+    hitRadius: 0.34
+    weapon: 3
+    innateMissiles: 0
+    magnetBonus: 1.8
+    powerDuration: 1.4
+    engines:
+    - {x: 0.535, y: 0.93}
+    - {x: 0.465, y: 0.93}
+  - name: TITAN
+    description: Heavy shells detonate on impact and damage everything nearby.
+    cost: 5200
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 10
+    hull: 5
+    dashCooldown: 1.6
+    fireRate: 1
+    damage: 1
+    startShield: 0
+    shipClass: 2
+    role: BATTLESHIP
+    sprite: {fileID: 21300000, guid: b36de6577b338d74395b656ea508a1a1, type: 3}
+    visualScale: 1.1
+    hitRadius: 0.38
+    weapon: 4
+    innateMissiles: 0
+    magnetBonus: 1
+    powerDuration: 1
+    engines:
+    - {x: 0.5, y: 0.96}
+    - {x: 0.58, y: 0.9}
+    - {x: 0.42, y: 0.9}
+  - name: LEVIATHAN
+    description: Broadside cannons and built-in seeker missiles. The last word.
+    cost: 7500
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    speed: 9
+    hull: 6
+    dashCooldown: 1.8
+    fireRate: 1
+    damage: 1
+    startShield: 0
+    shipClass: 2
+    role: DREADNOUGHT
+    sprite: {fileID: 21300000, guid: a942b76e28fe247468dfed1f8f3aff17, type: 3}
+    visualScale: 1.12
+    hitRadius: 0.42
+    weapon: 5
+    innateMissiles: 1
+    magnetBonus: 1
+    powerDuration: 1
+    engines:
+    - {x: 0.62, y: 0.93}
+    - {x: 0.54, y: 0.95}
+    - {x: 0.46, y: 0.95}
+    - {x: 0.38, y: 0.93}
+  upgrades:
+  - id: 2
+    nameEn: PHASE ROUNDS
+    nameDe: PHASENGESCHOSSE
+    descEn: Shots pierce +1 enemy, but deal 10% less damage.
+    descDe: "Sch\xFCsse durchschlagen +1 Gegner, verursachen aber 10% weniger Schaden."
+    maxLevel: 2
+    weight: 0.9
+    rarity: 0
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 347f15125c20eef4e83006ed562125bc, type: 3}
+    color: {r: 0.45, g: 0.8, b: 1, a: 1}
+  - id: 16
+    nameEn: RICOCHET
+    nameDe: "QUERSCHL\xC4GER"
+    descEn: Killing shots bounce to the nearest enemy with 70% damage. +1 bounce per level.
+    descDe: "T\xF6dliche Sch\xFCsse prallen mit 70% Schaden zum n\xE4chsten Gegner ab. +1 Abpraller pro Stufe."
+    maxLevel: 2
+    weight: 0.9
+    rarity: 1
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 1aaa2e33f0801c34a8a252e86b789503, type: 3}
+    color: {r: 0.5, g: 0.85, b: 1, a: 1}
+  - id: 17
+    nameEn: ARC EMITTER
+    nameDe: LICHTBOGEN-EMITTER
+    descEn: Every 6th hit releases an arc that jumps to 3 more enemies. +1 jump per level.
+    descDe: "Jeder 6. Treffer l\xF6st einen Lichtbogen aus, der auf 3 weitere Gegner \xFCberspringt. +1 Sprung pro Stufe."
+    maxLevel: 2
+    weight: 0.85
+    rarity: 1
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 59310bc7e93020c4893354bfb6aa4ec1, type: 3}
+    color: {r: 0.7, g: 0.95, b: 1, a: 1}
+  - id: 18
+    nameEn: CONCUSSIVE ROUNDS
+    nameDe: WUCHTGESCHOSSE
+    descEn: Ignore armour (+25% against armoured targets) and break shields twice as fast.
+    descDe: Ignoriert Panzerung (+25% gegen gepanzerte Ziele) und bricht Schilde doppelt so schnell.
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: cf25a004178e6d040baa182dbf40382e, type: 3}
+    color: {r: 1, g: 0.8, b: 0.5, a: 1}
+  - id: 3
+    nameEn: SEEKER MISSILES
+    nameDe: SUCHRAKETEN
+    descEn: Automatically launches homing missiles. More missiles per level.
+    descDe: Feuert automatisch zielsuchende Raketen. Mehr Raketen pro Stufe.
+    maxLevel: 3
+    weight: 0.9
+    rarity: 0
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: bfe89658c4015504da304519d44487f0, type: 3}
+    color: {r: 1, g: 0.6, b: 0.25, a: 1}
+  - id: 4
+    nameEn: WINGMAN DRONE
+    nameDe: "FL\xDCGELDROHNE"
+    descEn: An orbiting drone fights at your side.
+    descDe: "Eine kreisende Drohne k\xE4mpft an deiner Seite."
+    maxLevel: 2
+    weight: 0.8
+    rarity: 2
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 57a0c51b19f4fae419f076157388a08f, type: 3}
+    color: {r: 0.35, g: 1, b: 0.9, a: 1}
+  - id: 0
+    nameEn: HEAVY ROUNDS
+    nameDe: SCHWERE MUNITION
+    descEn: +12% weapon damage.
+    descDe: +12% Waffenschaden.
+    maxLevel: 3
+    weight: 0.6
+    rarity: 0
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: c810f329274f69f428b279c1a1cdc3a7, type: 3}
+    color: {r: 1, g: 0.4, b: 0.35, a: 1}
+  - id: 5
+    nameEn: DASH NOVA
+    nameDe: DASH-NOVA
+    descEn: Dashing releases a shockwave that erases nearby bullets and damages enemies.
+    descDe: "Dashen l\xF6st eine Schockwelle aus, die nahe Geschosse l\xF6scht und Gegner trifft."
+    maxLevel: 2
+    weight: 0.8
+    rarity: 0
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: a12eeacc13708a841b35fe582afedc20, type: 3}
+    color: {r: 0.45, g: 0.95, b: 1, a: 1}
+  - id: 6
+    nameEn: AFTERBURNER
+    nameDe: NACHBRENNER
+    descEn: A perfect dodge refunds your dash and grants 3 s of Plasma Overdrive.
+    descDe: "Ein perfektes Ausweichen l\xE4dt den Dash sofort auf und gibt 3 s Plasma-Overdrive."
+    maxLevel: 1
+    weight: 0.9
+    rarity: 0
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: a1ec50574931a6b4fa127bede593f445, type: 3}
+    color: {r: 0.4, g: 0.85, b: 1, a: 1}
+  - id: 19
+    nameEn: MOMENTUM
+    nameDe: MOMENTUM
+    descEn: Every kill adds +3% damage, up to +30%. Lost when you are hit.
+    descDe: Jeder Abschuss gibt +3% Schaden, bis zu +30%. Geht bei einem Treffer verloren.
+    maxLevel: 1
+    weight: 0.9
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: f8e531388ea5b534a8ec1312c242f336, type: 3}
+    color: {r: 1, g: 0.7, b: 0.3, a: 1}
+  - id: 13
+    nameEn: CHAIN AMPLIFIER
+    nameDe: "KETTENVERST\xC4RKER"
+    descEn: Combo chains last 0.7 s longer.
+    descDe: "Kombo-Ketten halten 0,7 s l\xE4nger."
+    maxLevel: 2
+    weight: 0.8
+    rarity: 0
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: c3a55a58115d37f46a90b94f85a08841, type: 3}
+    color: {r: 1, g: 0.85, b: 0.3, a: 1}
+  - id: 20
+    nameEn: EXECUTIONER
+    nameDe: VOLLSTRECKER
+    descEn: Enemies below 30% health take 80% more damage (bosses +30%).
+    descDe: Gegner unter 30% Gesundheit erleiden 80% mehr Schaden (Bosse +30%).
+    maxLevel: 1
+    weight: 0.85
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 8495e0cee251e27459854887e65b1d02, type: 3}
+    color: {r: 1, g: 0.45, b: 0.4, a: 1}
+  - id: 21
+    nameEn: GLASS CANNON
+    nameDe: GLASKANONE
+    descEn: +40% damage, but -1 maximum hull.
+    descDe: "+40% Schaden, aber -1 maximale H\xFClle."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 2
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: a720a8e92b9e56643989a7b901e2f3a9, type: 3}
+    color: {r: 1, g: 0.5, b: 0.5, a: 1}
+  - id: 22
+    nameEn: BOUNTY CONTRACT
+    nameDe: KOPFGELDVERTRAG
+    descEn: Enemies have +25% health and fire 10% more. You earn +50% score and +35% credits.
+    descDe: "Gegner haben +25% Gesundheit und feuern 10% mehr. Du erh\xE4ltst +50% Punkte und +35% Credits."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 3392c1989bb6fea4b9dd45689e66246d, type: 3}
+    color: {r: 1, g: 0.8, b: 0.35, a: 1}
+  - id: 23
+    nameEn: LAST STAND
+    nameDe: LETZTES GEFECHT
+    descEn: 'At 1 hull: +50% damage and fire rate.'
+    descDe: "Bei 1 H\xFClle: +50% Schaden und Feuerrate."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 92f22da0834443843b52c10da8a2e7c1, type: 3}
+    color: {r: 1, g: 0.4, b: 0.4, a: 1}
+  - id: 15
+    nameEn: OVERCLOCK
+    nameDe: "\xDCBERTAKTUNG"
+    descEn: Start every wave with 6 s of Plasma Overdrive, but power-ups last 25% shorter.
+    descDe: "Starte jede Welle mit 6 s Plasma-Overdrive, aber Power-ups halten 25% k\xFCrzer."
+    maxLevel: 1
+    weight: 0.7
+    rarity: 2
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: fdb01671b1faaf846bdc49b865b2abd0, type: 3}
+    color: {r: 1, g: 0.6, b: 0.2, a: 1}
+  - id: 8
+    nameEn: SURGE LINK
+    nameDe: SURGE-KOPPLUNG
+    descEn: The AEGIS surge charges 20% faster and grants you 5 s of Plasma Overdrive.
+    descDe: "Der AEGIS-Surge l\xE4dt 20% schneller und gibt dir 5 s Plasma-Overdrive."
+    maxLevel: 1
+    weight: 0.9
+    rarity: 1
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: cc4f40fa1cab3ba408b858c83e77155e, type: 3}
+    color: {r: 0.35, g: 0.95, b: 1, a: 1}
+  - id: 10
+    nameEn: MIRROR LATTICE
+    nameDe: SPIEGELGITTER
+    descEn: 20% chance per level that the dome reflects absorbed shots back at the enemy.
+    descDe: "Pro Stufe 20% Chance, dass die Kuppel absorbierte Sch\xFCsse zur\xFCckwirft."
+    maxLevel: 3
+    weight: 0.7
+    rarity: 2
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 0f70af4f83943c54d82df096312ef179, type: 3}
+    color: {r: 0.75, g: 0.6, b: 1, a: 1}
+  - id: 7
+    nameEn: ARMOR PLATING
+    nameDe: PANZERPLATTEN
+    descEn: +1 maximum hull, repaired at once. -6% top speed.
+    descDe: "+1 maximale H\xFClle, sofort repariert. -6% H\xF6chstgeschwindigkeit."
+    maxLevel: 2
+    weight: 0.8
+    rarity: 0
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: aff7824a7f1079f4d871adfa2a7c66bd, type: 3}
+    color: {r: 1, g: 0.4, b: 0.6, a: 1}
+  - id: 24
+    nameEn: TWIN LINK
+    nameDe: ZWILLINGSKOPPLUNG
+    descEn: Both pulse cannons fire every volley, each with 75% damage.
+    descDe: Beide Pulskanonen feuern jede Salve, jeweils mit 75% Schaden.
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 0
+    icon: {fileID: 21300000, guid: 8ade6b69d6af88f48ae3f5d146da1fb2, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 25
+    nameEn: NEEDLE STORM
+    nameDe: NADELSTURM
+    descEn: Every 20th needle releases a fan of 5 needles.
+    descDe: "Jede 20. Nadel l\xF6st einen F\xE4cher aus 5 Nadeln aus."
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 1
+    icon: {fileID: 21300000, guid: 7853a1b4fe22fe248aad3d4ae7a6c1c8, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 26
+    nameEn: PHASE RAIL
+    nameDe: PHASENSCHIENE
+    descEn: Railgun shots pierce +2 enemies and deal 25% more damage.
+    descDe: "Railgun-Sch\xFCsse durchschlagen +2 Gegner und machen 25% mehr Schaden."
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 2
+    icon: {fileID: 21300000, guid: 153cf6d2900557d4698a174b6868e77f, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 27
+    nameEn: BULWARK FIELD
+    nameDe: BOLLWERKFELD
+    descEn: Every wave starts with a 1-hit shield; shield power-ups absorb +2 hits.
+    descDe: Jede Welle beginnt mit einem 1-Treffer-Schild; Schild-Power-ups halten +2 Treffer.
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 3
+    icon: {fileID: 21300000, guid: cb4a8eef48d6569418a9bc789f2fcefd, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 28
+    nameEn: SCATTER SHELLS
+    nameDe: STREUGRANATEN
+    descEn: The tri-cannon adds two outward shells (85% damage each).
+    descDe: "Die Tri-Kanone feuert zwei zus\xE4tzliche Granaten nach au\xDFen (je 85% Schaden)."
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 4
+    icon: {fileID: 21300000, guid: 16ae412e514bf8a41bc73f119ab352db, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 29
+    nameEn: CLUSTER SHELLS
+    nameDe: SPLITTERGRANATEN
+    descEn: Heavy shells explode 50% wider and burst into 4 shrapnel bolts.
+    descDe: Schwere Granaten explodieren 50% weiter und zerspringen in 4 Splitter.
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 5
+    icon: {fileID: 21300000, guid: b36de6577b338d74395b656ea508a1a1, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 30
+    nameEn: BROADSIDE BARRAGE
+    nameDe: BREITSEITENSALVE
+    descEn: Every 3.5 s a 7-gun broadside fires; +1 seeker missile.
+    descDe: Alle 3,5 s feuert eine 7-Rohr-Breitseite; +1 Suchrakete.
+    maxLevel: 1
+    weight: 1
+    rarity: 1
+    category: 4
+    shipOnly: 6
+    icon: {fileID: 21300000, guid: a942b76e28fe247468dfed1f8f3aff17, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - id: 31
+    nameEn: GRAVITY WELL
+    nameDe: GRAVITATIONSSENKE
+    descEn: Kills can tear open a well that drags enemy bullets in, then implodes for heavy area damage.
+    descDe: "Absch\xFCsse k\xF6nnen eine Senke \xF6ffnen, die feindliche Geschosse einsaugt und dann mit hohem Fl\xE4chenschaden implodiert."
+    maxLevel: 1
+    weight: 0.7
+    rarity: 2
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 35f7e16d47708b4498053d6abec9079f, type: 3}
+    color: {r: 0.7, g: 0.6, b: 1, a: 1}
+  - id: 32
+    nameEn: SPLITTER
+    nameDe: SPLITTER
+    descEn: Every hit throws two fragments sideways for 35% damage. +35% per level.
+    descDe: Jeder Treffer schleudert zwei Splitter seitlich weg (35% Schaden). +35% pro Stufe.
+    maxLevel: 2
+    weight: 0.85
+    rarity: 1
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 13dad901b950d2c48bcfaf7050c1e0f2, type: 3}
+    color: {r: 0.55, g: 0.9, b: 1, a: 1}
+  - id: 34
+    nameEn: CHAIN DETONATION
+    nameDe: KETTENDETONATION
+    descEn: "Destroyed enemies explode for 50% of their maximum hull \u2013 packed formations go up in chains."
+    descDe: "Zerst\xF6rte Gegner explodieren mit 50% ihrer maximalen H\xFClle \u2013 dichte Formationen gehen in Ketten hoch."
+    maxLevel: 1
+    weight: 0.7
+    rarity: 2
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 5875a44f2806fd447ab961b670dbd64d, type: 3}
+    color: {r: 1, g: 0.6, b: 0.3, a: 1}
+  - id: 35
+    nameEn: HEAVY SLUG
+    nameDe: SCHWERES PROJEKTIL
+    descEn: 'Every 5th volley adds a slow slug: 3x damage, pierces 3 enemies. +50% per level.'
+    descDe: "Jede 5. Salve feuert ein langsames Projektil: 3-facher Schaden, durchschl\xE4gt 3 Gegner. +50% pro Stufe."
+    maxLevel: 2
+    weight: 0.9
+    rarity: 0
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 94f010f7a55873c409f9d738620280d9, type: 3}
+    color: {r: 1, g: 0.75, b: 0.4, a: 1}
+  - id: 36
+    nameEn: HEAT SEEKERS
+    nameDe: "W\xC4RMESUCHER"
+    descEn: Your primary shots curve gently towards enemies ahead of them.
+    descDe: "Deine Prim\xE4rsch\xFCsse biegen sanft zu Gegnern vor ihnen ab."
+    maxLevel: 1
+    weight: 0.9
+    rarity: 0
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: d1d80f99b32ad3048af1d50d3a0d4e48, type: 3}
+    color: {r: 1, g: 0.55, b: 0.35, a: 1}
+  - id: 37
+    nameEn: CRYO ROUNDS
+    nameDe: KRYO-GESCHOSSE
+    descEn: 'Hits chill enemies for 2 s: they move, aim and fire 40% slower and take 15% more damage.'
+    descDe: "Treffer k\xFChlen Gegner 2 s lang: Sie bewegen sich, zielen und feuern 40% langsamer und nehmen 15% mehr Schaden."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 0
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 97210e87755384640bf513f20f384699, type: 3}
+    color: {r: 0.55, g: 0.85, b: 1, a: 1}
+  - id: 33
+    nameEn: ORBITAL BLADES
+    nameDe: ORBITALKLINGEN
+    descEn: Two energy blades circle your ship, cutting enemies and slicing bullets apart. +2 blades per level.
+    descDe: Zwei Energieklingen kreisen um dein Schiff, schneiden Gegner und zerteilen Geschosse. +2 Klingen pro Stufe.
+    maxLevel: 2
+    weight: 0.8
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: cf35ef1ae455b0a439c3c27754a4d5c2, type: 3}
+    color: {r: 0.75, g: 0.55, b: 1, a: 1}
+  - id: 38
+    nameEn: TIME DILATION
+    nameDe: ZEITDEHNUNG
+    descEn: A perfect dodge slows all enemy bullets to 40% speed for 2.5 s.
+    descDe: Ein perfektes Ausweichen verlangsamt alle feindlichen Geschosse 2,5 s lang auf 40%.
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: e4b6819a886cd9c46a8db9dea1a3aaea, type: 3}
+    color: {r: 0.6, g: 0.9, b: 1, a: 1}
+  - id: 39
+    nameEn: VENGEANCE
+    nameDe: VERGELTUNG
+    descEn: Losing hull unleashes a blast that erases nearby bullets and deals heavy damage.
+    descDe: "Verlorene H\xFClle entfesselt eine Explosion, die Geschosse in der N\xE4he l\xF6scht und hohen Schaden verursacht."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 22ecccb0ed16639409c18df56a890783, type: 3}
+    color: {r: 1, g: 0.4, b: 0.4, a: 1}
+  - id: 40
+    nameEn: COMBO NOVA
+    nameDe: COMBO-NOVA
+    descEn: "Every multiplier step fires a shockwave around your ship \u2013 the higher the multiplier, the bigger the blast."
+    descDe: "Jede Multiplikator-Stufe l\xF6st eine Schockwelle um dein Schiff aus \u2013 je h\xF6her der Multiplikator, desto gr\xF6\xDFer."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: b05bd1f0575c54545b7f9002d5699b28, type: 3}
+    color: {r: 0.9, g: 0.75, b: 0.4, a: 1}
+  - id: 41
+    nameEn: PHANTOM DASH
+    nameDe: PHANTOMSPRUNG
+    descEn: Dashing leaves a decoy for 2 s that attracts aimed fire, then detonates.
+    descDe: "Ein Dash hinterl\xE4sst 2 s lang einen K\xF6der, der gezieltes Feuer anlockt und dann explodiert."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 6de514fe6f52c234bba7c3ed7a03beb2, type: 3}
+    color: {r: 0.6, g: 0.95, b: 1, a: 1}
+  - id: 42
+    nameEn: KINETIC DASH
+    nameDe: KINETISCHER DASH
+    descEn: Dash 30% further and ram through enemies for heavy damage.
+    descDe: Dashe 30% weiter und ramme dich mit hohem Schaden durch Gegner.
+    maxLevel: 1
+    weight: 0.9
+    rarity: 0
+    category: 1
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: f7a284b8d114be64a91cb4af009634d2, type: 3}
+    color: {r: 0.5, g: 0.9, b: 1, a: 1}
+  - id: 43
+    nameEn: BERSERK CORE
+    nameDe: BERSERKER-KERN
+    descEn: "Up to +60% damage \u2013 the more the city burns, the harder you hit."
+    descDe: "Bis zu +60% Schaden \u2013 je mehr die Stadt brennt, desto h\xE4rter triffst du."
+    maxLevel: 1
+    weight: 0.7
+    rarity: 2
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 151652328e830974dbeab3335e513edc, type: 3}
+    color: {r: 1, g: 0.35, b: 0.3, a: 1}
+  - id: 44
+    nameEn: DEATH WISH
+    nameDe: TODESSEHNSUCHT
+    descEn: Enemy bullets fly 15% faster. Skimming past them without dashing grants +4% damage (up to +40%) and surge charge.
+    descDe: Feindliche Geschosse fliegen 15% schneller. Knapp an ihnen vorbeifliegen (ohne Dash) gibt +4% Schaden (bis +40%) und Surge-Ladung.
+    maxLevel: 1
+    weight: 0.75
+    rarity: 1
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: ca4045cb9eedfd94fbfe6eba8e26f7d7, type: 3}
+    color: {r: 1, g: 0.5, b: 0.6, a: 1}
+  - id: 45
+    nameEn: BLOOD PACT
+    nameDe: BLUTPAKT
+    descEn: "Every wave start costs 8% city integrity \u2013 in return +35% damage and +20% fire rate for that wave."
+    descDe: "Jeder Wellenstart kostet 8% Stadtintegrit\xE4t \u2013 daf\xFCr +35% Schaden und +20% Feuerrate in dieser Welle."
+    maxLevel: 1
+    weight: 0.7
+    rarity: 2
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 7e03b5bddcadd5f49a384234bf09670e, type: 3}
+    color: {r: 0.9, g: 0.25, b: 0.35, a: 1}
+  - id: 46
+    nameEn: OVERLOAD REACTOR
+    nameDe: "\xDCBERLASTREAKTOR"
+    descEn: The surge charges 2.5x faster, but every discharge drains 6% city integrity.
+    descDe: "Der Surge l\xE4dt 2,5-mal schneller, aber jede Entladung kostet 6% Stadtintegrit\xE4t."
+    maxLevel: 1
+    weight: 0.75
+    rarity: 1
+    category: 2
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: de2043149d33395458981af2743c0e3c, type: 3}
+    color: {r: 1, g: 0.6, b: 0.25, a: 1}
+  - id: 47
+    nameEn: DOME BATTERIES
+    nameDe: KUPPELBATTERIEN
+    descEn: Every 12 bullets the dome absorbs give you 3 s of Plasma Overdrive.
+    descDe: Alle 12 von der Kuppel absorbierten Geschosse geben dir 3 s Plasma-Overdrive.
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: b9b24896ed105184990a578e8840e32a, type: 3}
+    color: {r: 0.45, g: 1, b: 1, a: 1}
+  - id: 48
+    nameEn: SENTRY POD
+    nameDe: "WACHGESCH\xDCTZ"
+    descEn: Each wave a turret deploys above the dome and fires for 25 s. +1 turret per level.
+    descDe: "Jede Welle setzt ein Gesch\xFCtz \xFCber der Kuppel ab, das 25 s lang feuert. +1 Gesch\xFCtz pro Stufe."
+    maxLevel: 2
+    weight: 0.8
+    rarity: 1
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: 93fec02a140a6ec47a5e6257539f2874, type: 3}
+    color: {r: 0.45, g: 0.9, b: 1, a: 1}
+  - id: 49
+    nameEn: PHASE SHIELD
+    nameDe: PHASENSCHILD
+    descEn: A one-hit shield forms around your ship every 14 s.
+    descDe: "Alle 14 s bildet sich ein Schild um dein Schiff, der einen Treffer abf\xE4ngt."
+    maxLevel: 1
+    weight: 0.8
+    rarity: 1
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: d24563d8bffc3c44bae121e5e2c7970f, type: 3}
+    color: {r: 0.6, g: 1, b: 0.9, a: 1}
+  - id: 50
+    nameEn: TRACTOR LINK
+    nameDe: TRAKTORVERBINDUNG
+    descEn: Pull power-ups from across the field; every pickup charges the surge by 15%.
+    descDe: "Ziehe Power-ups \xFCber das ganze Feld an; jede Aufnahme l\xE4dt den Surge um 15%."
+    maxLevel: 1
+    weight: 0.85
+    rarity: 0
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: b0732a77193bc984c9e7ef75f184bdd9, type: 3}
+    color: {r: 0.5, g: 1, b: 0.8, a: 1}
+  - id: 14
+    nameEn: EMERGENCY CREWS
+    nameDe: NOTFALLTEAMS
+    descEn: Repairs 25% city integrity and every dome segment by +1.
+    descDe: Repariert 25% der Stadt und jedes Kuppelsegment um +1.
+    maxLevel: 9
+    weight: 0.6
+    rarity: 0
+    category: 3
+    shipOnly: -1
+    icon: {fileID: 21300000, guid: f36ff2f3a7d133041943dba9e7412a19, type: 3}
+    color: {r: 0.5, g: 1, b: 0.6, a: 1}
+  bossPhase1: {fileID: 21300000, guid: acb7e4ffb4955bb48aaddd279eef422b, type: 3}
+  bossPhase2: {fileID: 21300000, guid: 3425e520a1ba8d346b10bb91f38cb3ba, type: 3}
+  spriteAlpha: {fileID: 2100000, guid: 099de2db3efdea6418518fb4b368f59b, type: 2}
+  spriteAdditive: {fileID: 2100000, guid: 9da5a26bb5ed88643968d890defc130c, type: 2}
+  particleAdditive: {fileID: 2100000, guid: 2bc1f39b6ccc99e4191538b94e04beeb, type: 2}
+  particleAlpha: {fileID: 2100000, guid: 0c1e01943214fde48a02f9e709533d21, type: 2}
+  scrollOpaque: {fileID: 2100000, guid: 961e1b216ec34a2449eba861faf1810c, type: 2}
+  scrollAdditive: {fileID: 2100000, guid: cc57c28be6282b74b87420c73f0fa975, type: 2}
+  sfx:
+  - id: 0
+    clip: {fileID: 8300000, guid: eacd2625a95c3284f87be0d24517f158, type: 3}
+    volume: 0.5
+    pitchJitter: 0.05
+    minInterval: 0.045
+  - id: 1
+    clip: {fileID: 8300000, guid: 38070f9a645fc0b4ba9aaed8e5a0d75a, type: 3}
+    volume: 0.55
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 2
+    clip: {fileID: 8300000, guid: 5cbfaf842c0588e4ca29c1b9a847fdcf, type: 3}
+    volume: 0.45
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 3
+    clip: {fileID: 8300000, guid: 5907a10add6decf419119b203aef988c, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 4
+    clip: {fileID: 8300000, guid: 1d0c0e263f661db40b305099c86c896b, type: 3}
+    volume: 0.55
+    pitchJitter: 0.05
+    minInterval: 0.05
+  - id: 5
+    clip: {fileID: 8300000, guid: 75742a140078b9043963933340c7c86c, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 6
+    clip: {fileID: 8300000, guid: 03922a974cbedbb4eae2ccc84deda51a, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 7
+    clip: {fileID: 8300000, guid: 322f00d75db797845895fe987936995b, type: 3}
+    volume: 0.6
+    pitchJitter: 0.05
+    minInterval: 0.035
+  - id: 8
+    clip: {fileID: 8300000, guid: d2138f54f40f291409c646ac8b10f637, type: 3}
+    volume: 0.6
+    pitchJitter: 0.05
+    minInterval: 0.06
+  - id: 9
+    clip: {fileID: 8300000, guid: a8b8f6e0aa2ebed42855bfb941290df3, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.04
+  - id: 10
+    clip: {fileID: 8300000, guid: d52f47fe6776ecc459397cf68235ffc9, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.05
+  - id: 11
+    clip: {fileID: 8300000, guid: 8efb43ca077ed8d41b43c937d5add9d4, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 12
+    clip: {fileID: 8300000, guid: 684aed384f096c64ba1aab6239fcf2cd, type: 3}
+    volume: 1.1
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 13
+    clip: {fileID: 8300000, guid: 7918cfea3adef9246bb5e87b2d825e6a, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 14
+    clip: {fileID: 8300000, guid: 51491f7d9beb58947b99da037ce31c08, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 15
+    clip: {fileID: 8300000, guid: 05ff3e24e8296c54aa7b9212ec367f0c, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 16
+    clip: {fileID: 8300000, guid: a8d150f40f72e024fb664c476f8729f0, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 17
+    clip: {fileID: 8300000, guid: 6ee033fd8148015418ba20fdacdeb7da, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 18
+    clip: {fileID: 8300000, guid: d38cf0c2b6b86154f8e98435d942e26f, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 19
+    clip: {fileID: 8300000, guid: 8efe07606691aee479d9a5b1c5771c3d, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 20
+    clip: {fileID: 8300000, guid: 55eca41917586cf4d8f2e99a001a592c, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 21
+    clip: {fileID: 8300000, guid: 0c21c26dc9cc33b4f84412eb53d9dbbd, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 22
+    clip: {fileID: 8300000, guid: 67b8f7d43eb103e43a67a9c908ee5b86, type: 3}
+    volume: 0.6
+    pitchJitter: 0
+    minInterval: 0.02
+  - id: 23
+    clip: {fileID: 8300000, guid: 84e6108d4ee72024db832f8db8367a27, type: 3}
+    volume: 0.85
+    pitchJitter: 0
+    minInterval: 0.02
+  - id: 24
+    clip: {fileID: 8300000, guid: 921e6f04a03186f42ad73473bb86a888, type: 3}
+    volume: 0.85
+    pitchJitter: 0
+    minInterval: 0.02
+  - id: 25
+    clip: {fileID: 8300000, guid: 6e97605b0d710124cbdbb7aed6aa1dc8, type: 3}
+    volume: 0.9
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 26
+    clip: {fileID: 8300000, guid: b312fafddb9be634891b158211122612, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 27
+    clip: {fileID: 8300000, guid: cde56c10670ce764ea040c34c0af896f, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 28
+    clip: {fileID: 8300000, guid: 24998afdcd5f8ec41b0a78f80e036897, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 29
+    clip: {fileID: 8300000, guid: a17ca06a49daa4543962b62dba204365, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 30
+    clip: {fileID: 8300000, guid: 683d307abbbd3514885087de30dfb3f9, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 31
+    clip: {fileID: 8300000, guid: 0d052209bda18a147adad3580ec26471, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 32
+    clip: {fileID: 8300000, guid: 19a37fd8ea2f1e1469b89082baf206c1, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 33
+    clip: {fileID: 8300000, guid: 7f49aa8f7bbca1e458e78b5a24b4aa8c, type: 3}
+    volume: 0.6
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 34
+    clip: {fileID: 8300000, guid: e872837aac33bfd44afcc3e6dd4605f4, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  - id: 35
+    clip: {fileID: 8300000, guid: 4afc19dbde6eb624680ac0a2b3fd360e, type: 3}
+    volume: 0.85
+    pitchJitter: 0.05
+    minInterval: 0.02
+  musicMenu: {fileID: 8300000, guid: 1373c8d8a25c2bf49944c55fde0c2e2d, type: 3}
+  musicCombat: {fileID: 8300000, guid: 18bde3149e83cd64ab1a8f2438868afc, type: 3}
+  musicBoss: {fileID: 8300000, guid: 5b175ee85ccc8dd4b968ee4e60794e51, type: 3}
+  storyTimeline: {fileID: 11400000, guid: 7c3e6783b68be2c48914c15c4ba38fff, type: 2}
+  storyTimelineVersion: 4
+  uiPlanetMaterial: {fileID: 2100000, guid: 0aadba4d480716f4cb7c9f5ad73b7574, type: 2}
+  uiLitMaterial: {fileID: 2100000, guid: e6cf2fa00c5dddf4dbdd8509feaf5109, type: 2}
+  cinematicTextures:
+  - {fileID: 2800000, guid: 9d9b1c43ff1113b4599014d80a8b5e79, type: 3}
+  - {fileID: 2800000, guid: e706e39074a85a64495158528c83d78c, type: 3}
+  - {fileID: 2800000, guid: 2a3ac429c7c7f864f92bf5765acfba38, type: 3}
+  - {fileID: 2800000, guid: c623e7c0cfc0f0345943d663e79668e2, type: 3}
+  - {fileID: 2800000, guid: 338f462ffebac584e9d1831c1986a32f, type: 3}
+  - {fileID: 2800000, guid: a045412c9ed03b44f800d31b295cce0f, type: 3}
+  - {fileID: 2800000, guid: 36ef67e17eeb73640b3a6e6f5871c477, type: 3}
+  - {fileID: 2800000, guid: 4ef9a7445fef8a8458a5c2921b338335, type: 3}
+  - {fileID: 2800000, guid: e93920df410e26d4892e4b7938a6da01, type: 3}
+  - {fileID: 2800000, guid: 3aa6638b2c0ca2e45b41358f627fc7d4, type: 3}
+  - {fileID: 2800000, guid: 5a24b47c9f20ad6408901913d9f7fe70, type: 3}
+  - {fileID: 2800000, guid: e1d58773f4c1983438601b3316456510, type: 3}
+  - {fileID: 2800000, guid: 176c8a4172725c54d8cb3e0e3ed1421c, type: 3}
+  - {fileID: 2800000, guid: 995110a8b970a7c4fb22b910c1adc15b, type: 3}
+  - {fileID: 2800000, guid: 93d47a1e1cbd37443b195f919152aa85, type: 3}
+  - {fileID: 2800000, guid: 081ee4c6915263b498a1f6ad2cf61ec7, type: 3}
+  - {fileID: 2800000, guid: d37829bd5eb47a349859e8416f83d7b2, type: 3}
+  - {fileID: 2800000, guid: 07719d1d183f38f4cb6abf278bdc421a, type: 3}
+  - {fileID: 2800000, guid: b108d70eb2a7dbb4d91c51662337b05c, type: 3}
+  - {fileID: 2800000, guid: ada93eb9a2665eb4ba852cb2e5220ade, type: 3}
+  - {fileID: 2800000, guid: 0c5b9f37db2fe3b40bbaf0dddbf7310a, type: 3}
+  - {fileID: 2800000, guid: ac1c6cfd9c61ddf49a7f65d0e63aeb88, type: 3}
+  - {fileID: 2800000, guid: b794561248266164e9696a8ee2b84a33, type: 3}
+  - {fileID: 2800000, guid: 1ff4d41a7e195a14ea5a01aa31984342, type: 3}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd664b02de2770240ae7a0e7905e59a7, type: 3}
+  m_Name: Enemy_Scout
+  m_EditorClassIdentifier: Assembly-CSharp::Starfall.EnemyDefinition
+  kind: 0
+  displayName: Scout Drone
+  sprite: {fileID: 21300000, guid: e62ae72978eed9c48b0f4c3def5851f5, type: 3}
+  variants:
+  - {fileID: 21300000, guid: a79101b25c3da0e4ab371c786e552221, type: 3}
+  - {fileID: 21300000, guid: 5e049f4fe0c95674fa5efcd02e2b71ad, type: 3}
+  veteranSprite: {fileID: 21300000, guid: 263b41c724b457944ba030af27c03b09, type: 3}
+  scale: 1.35
+  glowColor: {r: 1, g: 0.3, b: 0.85, a: 1}
+  explosionColor: {r: 1, g: 0.4, b: 0.9, a: 1}
+  explosion: 0
+  maxHealth: 3
+  score: 100
+  hitRadius: 0.36
+  armored: 0
+  role: 0
+  armor: 0
+  shield: 0
+  evasive: 1
+  attackCooldown: {x: 3, y: 6}
+  bulletSpeed: 6.5
+  telegraphTime: 0.35
+  dropChance: 0.035

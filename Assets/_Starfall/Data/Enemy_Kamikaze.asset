@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd664b02de2770240ae7a0e7905e59a7, type: 3}
+  m_Name: Enemy_Kamikaze
+  m_EditorClassIdentifier: Assembly-CSharp::Starfall.EnemyDefinition
+  kind: 3
+  displayName: Kamikaze Drone
+  sprite: {fileID: 21300000, guid: 5c28e62b5ae428d4b99aafd05fa94e11, type: 3}
+  variants:
+  - {fileID: 21300000, guid: fd45c11c1eb74474582f785c4e55e87c, type: 3}
+  - {fileID: 21300000, guid: dca84497a18bb1745955bf77d8bb434e, type: 3}
+  veteranSprite: {fileID: 21300000, guid: a71fc77faaf5d7e49b13fe5abaa23c78, type: 3}
+  scale: 1.3
+  glowColor: {r: 1, g: 0.25, b: 0.15, a: 1}
+  explosionColor: {r: 1, g: 0.45, b: 0.15, a: 1}
+  explosion: 1
+  maxHealth: 3
+  score: 300
+  hitRadius: 0.32
+  armored: 0
+  role: 0
+  armor: 0
+  shield: 0
+  evasive: 0
+  attackCooldown: {x: 3, y: 6}
+  bulletSpeed: 0
+  telegraphTime: 0.75
+  dropChance: 0.05

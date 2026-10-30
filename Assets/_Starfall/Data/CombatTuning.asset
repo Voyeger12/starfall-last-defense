@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb1eddd8d6f7e3e438c32e1238fcdf2b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Starfall.CombatTuning
+  hpPerWave: 0.07
+  hpPerWaveEndless: 0.03
+  armorPerFiveWaves: 0.08
+  bossHpPerWave: 0.035
+  veteranFromWave: 6
+  veteranChance: 0.08
+  veteranChancePerWave: 0.025
+  veteranChanceMax: 0.35
+  veteranHp: 1.5
+  veteranShield: 0.35
+  veteranCooldown: 0.75
+  armorMinFraction: 0.35
+  beamArmorFactor: 0.3
+  shieldRegenDelay: 2.6
+  shieldRegenRate: 0.3
+  dodgeFromWave: 3
+  dodgeChance: 0.12
+  dodgeChancePerWave: 0.025
+  dodgeChanceMax: 0.4
+  dodgeCooldown: 2.2
+  wardenInterval: 6.5
+  wardenRange: 4.8
+  wardenTargets: 3
+  wardenShield: 3
+  wardenShieldPerWave: 0.3
+  executeThreshold: 0.3
+  executeMult: 1.8
+  executeBossMult: 1.3
+  ricochetDamage: 0.7
+  arcEvery: 6
+  arcDamage: 1.4
+  arcRange: 4.5
+  momentumPerKill: 0.03
+  momentumMax: 0.3
+  glassCannonDamage: 0.4
+  bountyHp: 1.25
+  bountyFire: 1.1
+  bountyScore: 1.5
+  bountyCredits: 1.35
+  lastStandMult: 1.5

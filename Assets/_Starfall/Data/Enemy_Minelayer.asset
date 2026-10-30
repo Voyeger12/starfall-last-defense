@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd664b02de2770240ae7a0e7905e59a7, type: 3}
+  m_Name: Enemy_Minelayer
+  m_EditorClassIdentifier: Assembly-CSharp::Starfall.EnemyDefinition
+  kind: 12
+  displayName: Minelayer
+  sprite: {fileID: 21300000, guid: 72a0b97a9c408e74f8c7533a667c2bd8, type: 3}
+  variants: []
+  veteranSprite: {fileID: 0}
+  scale: 1.25
+  glowColor: {r: 0.3, g: 1, b: 0.8, a: 1}
+  explosionColor: {r: 0.4, g: 1, b: 0.8, a: 1}
+  explosion: 1
+  maxHealth: 9
+  score: 400
+  hitRadius: 0.5
+  armored: 0
+  role: 1
+  armor: 0
+  shield: 0
+  evasive: 0
+  attackCooldown: {x: 5, y: 8}
+  bulletSpeed: 6
+  telegraphTime: 0.5
+  dropChance: 0.08

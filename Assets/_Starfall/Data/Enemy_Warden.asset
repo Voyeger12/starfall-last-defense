@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd664b02de2770240ae7a0e7905e59a7, type: 3}
+  m_Name: Enemy_Warden
+  m_EditorClassIdentifier: Assembly-CSharp::Starfall.EnemyDefinition
+  kind: 7
+  displayName: Warden
+  sprite: {fileID: 21300000, guid: 9b686b5835c44b043a616a4147355c37, type: 3}
+  variants:
+  - {fileID: 21300000, guid: c7110514fc9f4294881c7c326c1e1529, type: 3}
+  - {fileID: 21300000, guid: d61b1cc835cea9d44a60be22acda12d9, type: 3}
+  veteranSprite: {fileID: 21300000, guid: e0d7d15ffb098e74ea55aae755370711, type: 3}
+  scale: 1.15
+  glowColor: {r: 1, g: 0.45, b: 0.85, a: 1}
+  explosionColor: {r: 1, g: 0.5, b: 0.9, a: 1}
+  explosion: 1
+  maxHealth: 10
+  score: 600
+  hitRadius: 0.5
+  armored: 0
+  role: 3
+  armor: 0.15
+  shield: 3
+  evasive: 0
+  attackCooldown: {x: 6, y: 8}
+  bulletSpeed: 0
+  telegraphTime: 0.7
+  dropChance: 0.12

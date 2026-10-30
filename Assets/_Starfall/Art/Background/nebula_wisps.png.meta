@@ -1,0 +1,5462 @@
+fileFormatVersion: 2
+guid: 00028126d8113074d8e09dcb04e0a465
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6219669860298697553
+    second: nebula_wisps_0
+  - first:
+      213: 8159906553028479541
+    second: nebula_wisps_1
+  - first:
+      213: 253862156650094172
+    second: nebula_wisps_2
+  - first:
+      213: -3105259039066474019
+    second: nebula_wisps_3
+  - first:
+      213: -2772458982904619144
+    second: nebula_wisps_4
+  - first:
+      213: 5005034073922634610
+    second: nebula_wisps_5
+  - first:
+      213: 5662279136447803985
+    second: nebula_wisps_6
+  - first:
+      213: -8364564802761185656
+    second: nebula_wisps_7
+  - first:
+      213: 660418620133069158
+    second: nebula_wisps_8
+  - first:
+      213: 5117333628915749575
+    second: nebula_wisps_9
+  - first:
+      213: -6543943539821722707
+    second: nebula_wisps_10
+  - first:
+      213: -5612282790173909967
+    second: nebula_wisps_11
+  - first:
+      213: 6041712879046967487
+    second: nebula_wisps_12
+  - first:
+      213: -140882748215838375
+    second: nebula_wisps_13
+  - first:
+      213: 4935576952207187699
+    second: nebula_wisps_14
+  - first:
+      213: -8750512019758958471
+    second: nebula_wisps_15
+  - first:
+      213: -4433637569040471313
+    second: nebula_wisps_16
+  - first:
+      213: -1840585803963398158
+    second: nebula_wisps_17
+  - first:
+      213: -8238458024172898538
+    second: nebula_wisps_18
+  - first:
+      213: -6494939110819114946
+    second: nebula_wisps_19
+  - first:
+      213: -8164831831153606419
+    second: nebula_wisps_20
+  - first:
+      213: 3369769956409020505
+    second: nebula_wisps_21
+  - first:
+      213: 1533413550620403126
+    second: nebula_wisps_22
+  - first:
+      213: -2155796408318381025
+    second: nebula_wisps_23
+  - first:
+      213: -2314959996380789079
+    second: nebula_wisps_24
+  - first:
+      213: -8527473460563141917
+    second: nebula_wisps_25
+  - first:
+      213: 8909741570652304645
+    second: nebula_wisps_26
+  - first:
+      213: -873773194129558067
+    second: nebula_wisps_27
+  - first:
+      213: 9219537086791745864
+    second: nebula_wisps_28
+  - first:
+      213: 6878424480729542074
+    second: nebula_wisps_29
+  - first:
+      213: -2429797772523541656
+    second: nebula_wisps_30
+  - first:
+      213: -3049900633079349836
+    second: nebula_wisps_31
+  - first:
+      213: -7847452832144474758
+    second: nebula_wisps_32
+  - first:
+      213: -448503988928918917
+    second: nebula_wisps_33
+  - first:
+      213: -3925978275547573445
+    second: nebula_wisps_34
+  - first:
+      213: -3116215676432025028
+    second: nebula_wisps_35
+  - first:
+      213: -5761851134186261066
+    second: nebula_wisps_36
+  - first:
+      213: 7376838631980280875
+    second: nebula_wisps_37
+  - first:
+      213: 5596711626102930322
+    second: nebula_wisps_38
+  - first:
+      213: 5955006949315688814
+    second: nebula_wisps_39
+  - first:
+      213: -8113073722052750528
+    second: nebula_wisps_40
+  - first:
+      213: -5638722929154984201
+    second: nebula_wisps_41
+  - first:
+      213: -7134450423664111650
+    second: nebula_wisps_42
+  - first:
+      213: 2687661104752648560
+    second: nebula_wisps_43
+  - first:
+      213: 7034230180331187339
+    second: nebula_wisps_44
+  - first:
+      213: 874738865724681897
+    second: nebula_wisps_45
+  - first:
+      213: 6299405724306498474
+    second: nebula_wisps_46
+  - first:
+      213: -7658654322950628779
+    second: nebula_wisps_47
+  - first:
+      213: -242135461088888932
+    second: nebula_wisps_48
+  - first:
+      213: -8254242223606573881
+    second: nebula_wisps_49
+  - first:
+      213: 5702061411337280413
+    second: nebula_wisps_50
+  - first:
+      213: -2711502328335776954
+    second: nebula_wisps_51
+  - first:
+      213: -6858069094985825887
+    second: nebula_wisps_52
+  - first:
+      213: 8348142993398274055
+    second: nebula_wisps_53
+  - first:
+      213: 1697510216696784712
+    second: nebula_wisps_54
+  - first:
+      213: 2407643010137586105
+    second: nebula_wisps_55
+  - first:
+      213: -2291480059493460330
+    second: nebula_wisps_56
+  - first:
+      213: -4893590668963452795
+    second: nebula_wisps_57
+  - first:
+      213: 9030316991280248587
+    second: nebula_wisps_58
+  - first:
+      213: 429301664254885915
+    second: nebula_wisps_59
+  - first:
+      213: 7265940042289048779
+    second: nebula_wisps_60
+  - first:
+      213: 467441701310517488
+    second: nebula_wisps_61
+  - first:
+      213: 4942946082808423726
+    second: nebula_wisps_62
+  - first:
+      213: 2915714665029418137
+    second: nebula_wisps_63
+  - first:
+      213: 7344449277465910530
+    second: nebula_wisps_64
+  - first:
+      213: -6133902736353331899
+    second: nebula_wisps_65
+  - first:
+      213: 6071380267779151604
+    second: nebula_wisps_66
+  - first:
+      213: -2325298898850434366
+    second: nebula_wisps_67
+  - first:
+      213: 4280537452810226158
+    second: nebula_wisps_68
+  - first:
+      213: 7416069956129060083
+    second: nebula_wisps_69
+  - first:
+      213: 6335663762774125416
+    second: nebula_wisps_70
+  - first:
+      213: 648606477530856838
+    second: nebula_wisps_71
+  - first:
+      213: -8061253278967944318
+    second: nebula_wisps_72
+  - first:
+      213: -840839765687228643
+    second: nebula_wisps_73
+  - first:
+      213: 8364509605953754344
+    second: nebula_wisps_74
+  - first:
+      213: -3246038688696100968
+    second: nebula_wisps_75
+  - first:
+      213: 5528284064848140138
+    second: nebula_wisps_76
+  - first:
+      213: 1796824887307033196
+    second: nebula_wisps_77
+  - first:
+      213: 3048088282712746004
+    second: nebula_wisps_78
+  - first:
+      213: -6430978279325891039
+    second: nebula_wisps_79
+  - first:
+      213: 4606399703182463278
+    second: nebula_wisps_80
+  - first:
+      213: 1601647387482698129
+    second: nebula_wisps_81
+  - first:
+      213: -1217056106092380402
+    second: nebula_wisps_82
+  - first:
+      213: 6331341063273255058
+    second: nebula_wisps_83
+  - first:
+      213: 891462541595912298
+    second: nebula_wisps_84
+  - first:
+      213: -5553921373763535552
+    second: nebula_wisps_85
+  - first:
+      213: -8924724800576536118
+    second: nebula_wisps_86
+  - first:
+      213: -808241621873040876
+    second: nebula_wisps_87
+  - first:
+      213: -211924685096461999
+    second: nebula_wisps_88
+  - first:
+      213: 1095538040304659360
+    second: nebula_wisps_89
+  - first:
+      213: -5971798037529075036
+    second: nebula_wisps_90
+  - first:
+      213: -8335102785527818592
+    second: nebula_wisps_91
+  - first:
+      213: -6015411910417089560
+    second: nebula_wisps_92
+  - first:
+      213: -5470778517222361008
+    second: nebula_wisps_93
+  - first:
+      213: 2829630853091522960
+    second: nebula_wisps_94
+  - first:
+      213: -482741831219232937
+    second: nebula_wisps_95
+  - first:
+      213: 5266593129662496768
+    second: nebula_wisps_96
+  - first:
+      213: -320764864339216254
+    second: nebula_wisps_97
+  - first:
+      213: -2265978368349435133
+    second: nebula_wisps_98
+  - first:
+      213: -2113638191368556756
+    second: nebula_wisps_99
+  - first:
+      213: 5491386143240879726
+    second: nebula_wisps_100
+  - first:
+      213: 2685051392142495801
+    second: nebula_wisps_101
+  - first:
+      213: 8758892090594130601
+    second: nebula_wisps_102
+  - first:
+      213: 1556397168720211509
+    second: nebula_wisps_103
+  - first:
+      213: 5203770834137070586
+    second: nebula_wisps_104
+  - first:
+      213: 8428831952273388576
+    second: nebula_wisps_105
+  - first:
+      213: 4282208141155222890
+    second: nebula_wisps_106
+  - first:
+      213: 7438816405273682144
+    second: nebula_wisps_107
+  - first:
+      213: 5857289655068148400
+    second: nebula_wisps_108
+  - first:
+      213: 6234090924935201130
+    second: nebula_wisps_109
+  - first:
+      213: -3032092592233855682
+    second: nebula_wisps_110
+  - first:
+      213: 8908016508858840355
+    second: nebula_wisps_111
+  - first:
+      213: -3464363737305151353
+    second: nebula_wisps_112
+  - first:
+      213: 7525919568763597690
+    second: nebula_wisps_113
+  - first:
+      213: 2816673778137602365
+    second: nebula_wisps_114
+  - first:
+      213: 174178479149563410
+    second: nebula_wisps_115
+  - first:
+      213: -1966172270562555194
+    second: nebula_wisps_116
+  - first:
+      213: -2469578183173099796
+    second: nebula_wisps_117
+  - first:
+      213: 7460483604256695788
+    second: nebula_wisps_118
+  - first:
+      213: 5357810503261910620
+    second: nebula_wisps_119
+  - first:
+      213: 1437320639041389359
+    second: nebula_wisps_120
+  - first:
+      213: -3217514679236880055
+    second: nebula_wisps_121
+  - first:
+      213: -4809300521309180651
+    second: nebula_wisps_122
+  - first:
+      213: -7842378271674613064
+    second: nebula_wisps_123
+  - first:
+      213: 3122701125993906125
+    second: nebula_wisps_124
+  - first:
+      213: 4520812370109700766
+    second: nebula_wisps_125
+  - first:
+      213: -4656324935809254028
+    second: nebula_wisps_126
+  - first:
+      213: -7936745834334638431
+    second: nebula_wisps_127
+  - first:
+      213: -6961534379940902592
+    second: nebula_wisps_128
+  - first:
+      213: -2561963411829546097
+    second: nebula_wisps_129
+  - first:
+      213: -4510251735742183919
+    second: nebula_wisps_130
+  - first:
+      213: -8694615426815866756
+    second: nebula_wisps_131
+  - first:
+      213: 1140611150082991767
+    second: nebula_wisps_132
+  - first:
+      213: 5745888794995291848
+    second: nebula_wisps_133
+  - first:
+      213: 8724107112899060282
+    second: nebula_wisps_134
+  - first:
+      213: 6341070979564377879
+    second: nebula_wisps_135
+  - first:
+      213: -8816448504668508710
+    second: nebula_wisps_136
+  - first:
+      213: -8067513955886633919
+    second: nebula_wisps_137
+  - first:
+      213: 1341293689790215823
+    second: nebula_wisps_138
+  - first:
+      213: -3840815371658255925
+    second: nebula_wisps_139
+  - first:
+      213: -345450324670190975
+    second: nebula_wisps_140
+  - first:
+      213: 5235057075469007021
+    second: nebula_wisps_141
+  - first:
+      213: 2166567506997806006
+    second: nebula_wisps_142
+  - first:
+      213: 8857899162250593196
+    second: nebula_wisps_143
+  - first:
+      213: 5867421318122032565
+    second: nebula_wisps_144
+  - first:
+      213: -5934351434216132976
+    second: nebula_wisps_145
+  - first:
+      213: 3825124703811497648
+    second: nebula_wisps_146
+  - first:
+      213: 1049946594343036298
+    second: nebula_wisps_147
+  - first:
+      213: -263647468193739884
+    second: nebula_wisps_148
+  - first:
+      213: -4825353969571307180
+    second: nebula_wisps_149
+  - first:
+      213: 3050223956271143281
+    second: nebula_wisps_150
+  - first:
+      213: 8688356855252694251
+    second: nebula_wisps_151
+  - first:
+      213: 7821283089661270929
+    second: nebula_wisps_152
+  - first:
+      213: 3361630310234755422
+    second: nebula_wisps_153
+  - first:
+      213: 3366860601753142176
+    second: nebula_wisps_154
+  - first:
+      213: -5914530233360543574
+    second: nebula_wisps_155
+  - first:
+      213: 7565902627590106508
+    second: nebula_wisps_156
+  - first:
+      213: -7314819059251540571
+    second: nebula_wisps_157
+  - first:
+      213: 1184793402634219882
+    second: nebula_wisps_158
+  - first:
+      213: -5805322570366794804
+    second: nebula_wisps_159
+  - first:
+      213: -7193696540974039163
+    second: nebula_wisps_160
+  - first:
+      213: -7092460907902855594
+    second: nebula_wisps_161
+  - first:
+      213: -2379321595466681273
+    second: nebula_wisps_162
+  - first:
+      213: 3326969293705953195
+    second: nebula_wisps_163
+  - first:
+      213: -3304780040429650617
+    second: nebula_wisps_164
+  - first:
+      213: -4299585983602794512
+    second: nebula_wisps_165
+  - first:
+      213: 5245939782964787688
+    second: nebula_wisps_166
+  - first:
+      213: -6602503748310483593
+    second: nebula_wisps_167
+  - first:
+      213: -1261181653656183452
+    second: nebula_wisps_168
+  - first:
+      213: -1927247331195077695
+    second: nebula_wisps_169
+  - first:
+      213: 7400700145350811979
+    second: nebula_wisps_170
+  - first:
+      213: -6560804639037004258
+    second: nebula_wisps_171
+  - first:
+      213: 6532882520951949803
+    second: nebula_wisps_172
+  - first:
+      213: 2171954415914323916
+    second: nebula_wisps_173
+  - first:
+      213: -929236075183257111
+    second: nebula_wisps_174
+  - first:
+      213: 1624216071069647678
+    second: nebula_wisps_175
+  - first:
+      213: -3818171794523788082
+    second: nebula_wisps_176
+  - first:
+      213: -6028729446222292882
+    second: nebula_wisps_177
+  - first:
+      213: -2371134858413082301
+    second: nebula_wisps_178
+  - first:
+      213: -4982077194324099645
+    second: nebula_wisps_179
+  - first:
+      213: 4176601207973254180
+    second: nebula_wisps_180
+  - first:
+      213: 7234891740902603757
+    second: nebula_wisps_181
+  - first:
+      213: -6487012216968282971
+    second: nebula_wisps_182
+  - first:
+      213: -4665504561864218506
+    second: nebula_wisps_183
+  - first:
+      213: 7413040099912203585
+    second: nebula_wisps_184
+  - first:
+      213: 295429517958659507
+    second: nebula_wisps_185
+  - first:
+      213: -8344547034440984964
+    second: nebula_wisps_186
+  - first:
+      213: 294094564254479433
+    second: nebula_wisps_187
+  - first:
+      213: 2292077678634334153
+    second: nebula_wisps_188
+  - first:
+      213: 7125060385727669701
+    second: nebula_wisps_189
+  - first:
+      213: 225066699979761217
+    second: nebula_wisps_190
+  - first:
+      213: 5649930268798385458
+    second: nebula_wisps_191
+  - first:
+      213: -6861843337701268910
+    second: nebula_wisps_192
+  - first:
+      213: -4224071815290285607
+    second: nebula_wisps_193
+  - first:
+      213: -6795040141305207760
+    second: nebula_wisps_194
+  - first:
+      213: -2325801272731281625
+    second: nebula_wisps_195
+  - first:
+      213: -4557325145484313549
+    second: nebula_wisps_196
+  - first:
+      213: -3889161855005903448
+    second: nebula_wisps_197
+  - first:
+      213: -860694041654648999
+    second: nebula_wisps_198
+  - first:
+      213: -1119227616376513484
+    second: nebula_wisps_199
+  - first:
+      213: -8855994743934663949
+    second: nebula_wisps_200
+  - first:
+      213: -467345063262918248
+    second: nebula_wisps_201
+  - first:
+      213: 2768049398487939723
+    second: nebula_wisps_202
+  - first:
+      213: 2709476481333034988
+    second: nebula_wisps_203
+  - first:
+      213: 5352167561436522107
+    second: nebula_wisps_204
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nebula_wisps_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1017
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bae43e8c4b05650800000000000000
+      internalID: 6219669860298697553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a05a5e6cfcd3170800000000000000
+      internalID: 8159906553028479541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 992
+        width: 75
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e1b055946e58300800000000000000
+      internalID: 253862156650094172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_3
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1017
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd93fd83b57e7e4d0800000000000000
+      internalID: -3105259039066474019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 999
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f11a18e3f3689d0800000000000000
+      internalID: -2772458982904619144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_5
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 827
+        width: 397
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27382e0f8f3757540800000000000000
+      internalID: 5005034073922634610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_6
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 969
+        width: 68
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152b313efd4749e40800000000000000
+      internalID: 5662279136447803985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_7
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 992
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8862fa611a81beb80800000000000000
+      internalID: -8364564802761185656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 954
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661d5186c374a2900800000000000000
+      internalID: 660418620133069158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_9
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 973
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c21fac92db640740800000000000000
+      internalID: 5117333628915749575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_10
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 959
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3c6b6950e3f25a0800000000000000
+      internalID: -6543943539821722707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_11
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 959
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c55a8998a2d12b0800000000000000
+      internalID: -5612282790173909967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 905
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb04f766ad978d350800000000000000
+      internalID: 6041712879046967487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_13
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 873
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9593d9d03eb7b0ef0800000000000000
+      internalID: -140882748215838375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_14
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 939
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe1ae59611be7440800000000000000
+      internalID: 4935576952207187699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_15
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 930
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9783b732eafef8680800000000000000
+      internalID: -8750512019758958471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_16
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 939
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea24821f1e8872c0800000000000000
+      internalID: -4433637569040471313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_17
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 918
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7822096fce476e0800000000000000
+      internalID: -1840585803963398158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_18
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 912
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6173534831e1bad80800000000000000
+      internalID: -8238458024172898538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_19
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 872
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30d5d55a475dd5a0800000000000000
+      internalID: -6494939110819114946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_20
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 908
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0894d65b0b0be80800000000000000
+      internalID: -8164831831153606419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_21
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 915
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9501b8aebe3d3ce20800000000000000
+      internalID: 3369769956409020505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_22
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 902
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5ef7aff77c74510800000000000000
+      internalID: 1533413550620403126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_23
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 902
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14be1aa6921512e0800000000000000
+      internalID: -2155796408318381025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_24
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 900
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6cb72062c9fdfd0800000000000000
+      internalID: -2314959996380789079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_25
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 898
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea109f611458a980800000000000000
+      internalID: -8527473460563141917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_26
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 844
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505f24fa0c2c5ab70800000000000000
+      internalID: 8909741570652304645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_27
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 889
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc536adc8ebbfd3f0800000000000000
+      internalID: -873773194129558067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_28
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 893
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84103cb122062ff70800000000000000
+      internalID: 9219537086791745864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_29
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 883
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd2c3c2f92157f50800000000000000
+      internalID: 6878424480729542074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_30
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 848
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86be2bcaccf974ed0800000000000000
+      internalID: -2429797772523541656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_31
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 884
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdf01588839ca5d0800000000000000
+      internalID: -3049900633079349836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_32
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 870
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d356c0a3f381390800000000000000
+      internalID: -7847452832144474758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_33
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 877
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7acb839ff796c9f0800000000000000
+      internalID: -448503988928918917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_34
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 855
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3316122f8f1489c0800000000000000
+      internalID: -3925978275547573445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_35
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 873
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af3ca4a5af0c4d0800000000000000
+      internalID: -3116215676432025028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_36
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 859
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5752acbeac900b0800000000000000
+      internalID: -5761851134186261066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_37
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 854
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c2090d6abcf5660800000000000000
+      internalID: 7376838631980280875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_38
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 865
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bf92042938bad40800000000000000
+      internalID: 5596711626102930322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_39
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 856
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69b1f8f44f64a250800000000000000
+      internalID: 5955006949315688814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_40
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 854
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0435d784f62986f80800000000000000
+      internalID: -8113073722052750528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_41
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 866
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6fdd40f5b3fb1b0800000000000000
+      internalID: -5638722929154984201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_42
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 856
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf8dddb3275dfc90800000000000000
+      internalID: -7134450423664111650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_43
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 863
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0716a61f88d7c4520800000000000000
+      internalID: 2687661104752648560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_44
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 855
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ce8fe741b9e9160800000000000000
+      internalID: 7034230180331187339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_45
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 838
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae6fb22d52b32c00800000000000000
+      internalID: 874738865724681897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_46
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 800
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3e95d612cfb6750800000000000000
+      internalID: 6299405724306498474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_47
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 853
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a9407787ef6b590800000000000000
+      internalID: -7658654322950628779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_48
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 846
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97754eb413c3acf0800000000000000
+      internalID: -242135461088888932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_49
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 831
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c456e33e6a037d80800000000000000
+      internalID: -8254242223606573881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_50
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 835
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b983e84aac12f40800000000000000
+      internalID: 5702061411337280413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_51
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 835
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643c6ef9ffece5ad0800000000000000
+      internalID: -2711502328335776954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_52
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 842
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a109446e7e33d0a0800000000000000
+      internalID: -6858069094985825887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_53
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 829
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7089ba772df8ad370800000000000000
+      internalID: 8348142993398274055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_54
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 831
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847eecc5c84ce8710800000000000000
+      internalID: 1697510216696784712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_55
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 805
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9f33dbf8aa96120800000000000000
+      internalID: 2407643010137586105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_56
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 755
+        width: 120
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6965004d6070330e0800000000000000
+      internalID: -2291480059493460330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_57
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 794
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5886444c639761cb0800000000000000
+      internalID: -4893590668963452795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_58
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 724
+        width: 34
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07fe6a7571225d70800000000000000
+      internalID: 9030316991280248587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_59
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 786
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10856fc69f25f500800000000000000
+      internalID: 429301664254885915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_60
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 782
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccecebc8fdc5d460800000000000000
+      internalID: 7265940042289048779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_61
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 799
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f051df20cfac7600800000000000000
+      internalID: 467441701310517488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_62
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 786
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2564b1064fd89440800000000000000
+      internalID: 4942946082808423726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_63
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 720
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cb97b2a03b67820800000000000000
+      internalID: 2915714665029418137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_64
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 668
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dda3e84b9bce560800000000000000
+      internalID: 7344449277465910530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_65
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 700
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545fcd8c5ffffdaa0800000000000000
+      internalID: -6133902736353331899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_66
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 687
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6da4d9f20e14450800000000000000
+      internalID: 6071380267779151604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_67
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 664
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2b961b8f0eabfd0800000000000000
+      internalID: -2325298898850434366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_68
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 624
+        width: 75
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee942825226876b30800000000000000
+      internalID: 4280537452810226158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_69
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 681
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4f484455c2be660800000000000000
+      internalID: 7416069956129060083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_70
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 623
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b677cdf9ccce750800000000000000
+      internalID: 6335663762774125416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_71
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 655
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d7e34a720500900800000000000000
+      internalID: 648606477530856838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_72
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 638
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ba9a66adca02090800000000000000
+      internalID: -8061253278967944318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_73
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 655
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17a03520bcb454f0800000000000000
+      internalID: -840839765687228643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_74
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 651
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e457376b25b41470800000000000000
+      internalID: 8364509605953754344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_75
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 647
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8971819c201c3f2d0800000000000000
+      internalID: -3246038688696100968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_76
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 629
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67d9be111968bc40800000000000000
+      internalID: 5528284064848140138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_77
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 635
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a548b07ba9fe810800000000000000
+      internalID: 1796824887307033196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_78
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 641
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418af17c42cfc4a20800000000000000
+      internalID: 3048088282712746004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_79
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 567
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1260786e35390c6a0800000000000000
+      internalID: -6430978279325891039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_80
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 611
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21d7a1df183def30800000000000000
+      internalID: 4606399703182463278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_81
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 595
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191b65220d13a3610800000000000000
+      internalID: 1601647387482698129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_82
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 619
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fb4a47be52c1fe0800000000000000
+      internalID: -1217056106092380402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_83
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 618
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2901f34f6217dd750800000000000000
+      internalID: 6331341063273255058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_84
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 628
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68246a557c1f5c00800000000000000
+      internalID: 891462541595912298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_85
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 591
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04dff5ebfe18ce2b0800000000000000
+      internalID: -5553921373763535552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_86
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 616
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1448f3412052480800000000000000
+      internalID: -8924724800576536118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_87
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 547
+        width: 111
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4126293f68c88c4f0800000000000000
+      internalID: -808241621873040876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_88
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 587
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15950b92f971f0df0800000000000000
+      internalID: -211924685096461999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_89
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 620
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab69421b02243f00800000000000000
+      internalID: 1095538040304659360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_90
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 618
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a264b62359ef1da0800000000000000
+      internalID: -5971798037529075036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_91
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 593
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6de368d24c35c80800000000000000
+      internalID: -8335102785527818592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_92
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 610
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb7fed0db6f48ca0800000000000000
+      internalID: -6015411910417089560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_93
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 606
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0587f1c8ce3e314b0800000000000000
+      internalID: -5470778517222361008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_94
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 602
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0997104d44ed44720800000000000000
+      internalID: 2829630853091522960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_95
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 607
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fb4f7bcd4fc49f0800000000000000
+      internalID: -482741831219232937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_96
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 594
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000cb0e3c82b61940800000000000000
+      internalID: 5266593129662496768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_97
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 589
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28872ac2e0a6c8bf0800000000000000
+      internalID: -320764864339216254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_98
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 589
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b00ddfda0ad80e0800000000000000
+      internalID: -2265978368349435133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_99
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 595
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f27c37349daa2e0800000000000000
+      internalID: -2113638191368556756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_100
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 588
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6eff584a92553c40800000000000000
+      internalID: 5491386143240879726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_101
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 598
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9305250e308334520800000000000000
+      internalID: 2685051392142495801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_102
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 598
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa77d523f5dd8970800000000000000
+      internalID: 8758892090594130601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_103
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 414
+        width: 202
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53eedf29afe699510800000000000000
+      internalID: 1556397168720211509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_104
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 581
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb374db002873840800000000000000
+      internalID: 5203770834137070586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_105
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 578
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024b7b2b00a39f470800000000000000
+      internalID: 8428831952273388576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_106
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 570
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65c7d3cd957d6b30800000000000000
+      internalID: 4282208141155222890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_107
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 555
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0afa9ab1cfb3760800000000000000
+      internalID: 7438816405273682144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_108
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 549
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b248e478e5494150800000000000000
+      internalID: 5857289655068148400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_109
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 554
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61cf36aaa0f38650800000000000000
+      internalID: 6234090924935201130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_110
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 549
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35cec12ad7dbe5d0800000000000000
+      internalID: -3032092592233855682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_111
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 491
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325b8df61d1af9b70800000000000000
+      internalID: 8908016508858840355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_112
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 559
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7888e21398b1cefc0800000000000000
+      internalID: -3464363737305151353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_113
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 563
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73b05849ff617860800000000000000
+      internalID: 7525919568763597690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_114
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 537
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d399c0ab0e5d61720800000000000000
+      internalID: 2816673778137602365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_115
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 518
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e3a39676eca6200800000000000000
+      internalID: 174178479149563410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_116
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 535
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca45e5bcb0c6b4e0800000000000000
+      internalID: -1966172270562555194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_117
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 528
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceea9ee0abb4abdd0800000000000000
+      internalID: -2469578183173099796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_118
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 512
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5a85c8f46f88760800000000000000
+      internalID: 7460483604256695788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_119
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 533
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5678cc0444ca5a40800000000000000
+      internalID: 5357810503261910620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_120
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 533
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f234666818362f310800000000000000
+      internalID: 1437320639041389359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_121
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 506
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9491b7442771953d0800000000000000
+      internalID: -3217514679236880055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_122
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 524
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51de34918aee14db0800000000000000
+      internalID: -4809300521309180651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_123
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 490
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2c79a33864a2390800000000000000
+      internalID: -7842378271674613064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_124
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 482
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf349a1120165b20800000000000000
+      internalID: 3122701125993906125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_125
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 517
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a9498f5e62dbe30800000000000000
+      internalID: 4520812370109700766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_126
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 428
+        width: 122
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dbb422429616fb0800000000000000
+      internalID: -4656324935809254028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_127
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 495
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae2cefd6b30bd190800000000000000
+      internalID: -7936745834334638431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_128
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 505
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04904ff7d59a36f90800000000000000
+      internalID: -6961534379940902592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_129
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 474
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f832a5ec9d3127cd0800000000000000
+      internalID: -2561963411829546097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_130
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 472
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1168f7351fd5861c0800000000000000
+      internalID: -4510251735742183919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_131
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 481
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78420ad555865780800000000000000
+      internalID: -8694615426815866756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_132
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 463
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796eb8b3cc344df00800000000000000
+      internalID: 1140611150082991767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_133
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 491
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c677908a6f7dbf40800000000000000
+      internalID: 5745888794995291848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_134
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 486
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32aec66231421970800000000000000
+      internalID: 8724107112899060282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_135
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 479
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7171970a572000850800000000000000
+      internalID: 6341070979564377879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_136
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 489
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adda5baebcea5a580800000000000000
+      internalID: -8816448504668508710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_137
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 482
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ceed6fcce6a0090800000000000000
+      internalID: -8067513955886633919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_138
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f863b6f118b3d9210800000000000000
+      internalID: 1341293689790215823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_139
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 475
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1237cd4cea2bac0800000000000000
+      internalID: -3840815371658255925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_140
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 478
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a6d7e82c6b43bf0800000000000000
+      internalID: -345450324670190975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_141
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 480
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8b9327ca8a6a840800000000000000
+      internalID: 5235057075469007021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_142
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 472
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3028c2ba1311e10800000000000000
+      internalID: 2166567506997806006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_143
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 441
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca34d2e5b549dea70800000000000000
+      internalID: 8857899162250593196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_144
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 459
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdc7361a944d6150800000000000000
+      internalID: 5867421318122032565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_145
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 457
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ea737efc2f4ada0800000000000000
+      internalID: -5934351434216132976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_146
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 467
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be6148d6a2951530800000000000000
+      internalID: 3825124703811497648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_147
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 447
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85a2fc5dd8229e00800000000000000
+      internalID: 1049946594343036298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_148
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 453
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b81684606575cf0800000000000000
+      internalID: -263647468193739884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_149
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 436
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4516e286126e80db0800000000000000
+      internalID: -4825353969571307180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_150
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 445
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1799de60782945a20800000000000000
+      internalID: 3050223956271143281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_151
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 436
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4ba27e68e339870800000000000000
+      internalID: 8688356855252694251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_152
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 438
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b9707f787ca8c60800000000000000
+      internalID: 7821283089661270929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_153
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 365
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e519abbd4f8e6ae20800000000000000
+      internalID: 3361630310234755422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_154
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 409
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a301cff0ed79be20800000000000000
+      internalID: 3366860601753142176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_155
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 423
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa09c3bd61e5beda0800000000000000
+      internalID: -5914530233360543574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_156
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 419
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8de3ba9a5c7ff860800000000000000
+      internalID: 7565902627590106508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_157
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 426
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad0e0932da8c7a90800000000000000
+      internalID: -7314819059251540571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_158
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 399
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a613d38825b317010800000000000000
+      internalID: 1184793402634219882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_159
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 427
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3cab251e95f6fa0800000000000000
+      internalID: -5805322570366794804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_160
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 428
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f394d1c1bda2c90800000000000000
+      internalID: -7193696540974039163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_161
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 404
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6561b19b164829d90800000000000000
+      internalID: -7092460907902855594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_162
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 419
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744fac77d93fafed0800000000000000
+      internalID: -2379321595466681273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_163
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 411
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafb9f112f4cb2e20800000000000000
+      internalID: 3326969293705953195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_164
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 384
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74db36d00101322d0800000000000000
+      internalID: -3304780040429650617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_165
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 407
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff5b1ef35dc454c0800000000000000
+      internalID: -4299585983602794512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_166
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 406
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9b4bc30725dc840800000000000000
+      internalID: 5245939782964787688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_167
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 0
+        width: 444
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77db4cd82d13f54a0800000000000000
+      internalID: -6602503748310483593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_168
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 394
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d5590d7f16f7ee0800000000000000
+      internalID: -1261181653656183452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_169
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 415
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb3cc563ca0145e0800000000000000
+      internalID: -1927247331195077695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_170
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 585
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4121d4529194b660800000000000000
+      internalID: 7400700145350811979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_171
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 358
+        width: 47
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16e67101f653f4a0800000000000000
+      internalID: -6560804639037004258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_172
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 403
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be903b44a0679aa50800000000000000
+      internalID: 6532882520951949803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_173
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 407
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf0ae4a805542e10800000000000000
+      internalID: 2171954415914323916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_174
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 403
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9493286b0ba13f0800000000000000
+      internalID: -929236075183257111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_175
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 405
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33469249ef5a8610800000000000000
+      internalID: 1624216071069647678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_176
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 399
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc6eff7bf0230bc0800000000000000
+      internalID: -3818171794523788082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_177
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 406
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e689bfe9286a55ca0800000000000000
+      internalID: -6028729446222292882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_178
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 395
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349fdb9b869081fd0800000000000000
+      internalID: -2371134858413082301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_179
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 379
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdbcbc103b1cdab0800000000000000
+      internalID: -4982077194324099645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_180
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 379
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42496b98ba446f930800000000000000
+      internalID: 4176601207973254180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_181
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 366
+        width: 59
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb38ecc4bf776460800000000000000
+      internalID: 7234891740902603757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_182
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 383
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac7cf122c089f5a0800000000000000
+      internalID: -6487012216968282971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_183
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 387
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6786e14e15cc04fb0800000000000000
+      internalID: -4665504561864218506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_184
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 393
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d3ef4e1b860e660800000000000000
+      internalID: 7413040099912203585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_185
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 371
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd3712d493991400800000000000000
+      internalID: 295429517958659507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_186
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 349
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c761b98fea6323c80800000000000000
+      internalID: -8344547034440984964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_187
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 381
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944f2c0b275d41400800000000000000
+      internalID: 294094564254479433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_188
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 367
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7f99831881fcf10800000000000000
+      internalID: 2292077678634334153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_189
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 334
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5618eabac41e260800000000000000
+      internalID: 7125060385727669701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_190
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 340
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146201f98f89f1300800000000000000
+      internalID: 225066699979761217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_191
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 329
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d747515a5986e40800000000000000
+      internalID: 5649930268798385458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_192
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 195
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2526fe707d5d5c0a0800000000000000
+      internalID: -6861843337701268910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_193
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 166
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d112e760151165c0800000000000000
+      internalID: -4224071815290285607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_194
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 189
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034abfe3efa23b1a0800000000000000
+      internalID: -6795040141305207760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_195
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 161
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72753b8a01819bfd0800000000000000
+      internalID: -2325801272731281625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_196
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 151
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cb3790de021c0c0800000000000000
+      internalID: -4557325145484313549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_197
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 132
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5bf5606ebe60ac0800000000000000
+      internalID: -3889161855005903448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_198
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 11
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f11ea44533e04f0800000000000000
+      internalID: -860694041654648999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_199
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 26
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c121fa964b770f0800000000000000
+      internalID: -1119227616376513484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_200
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 23
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f24c0393bf291580800000000000000
+      internalID: -8855994743934663949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_201
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 23
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8996eac1428a389f0800000000000000
+      internalID: -467345063262918248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_202
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 11
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a7b9d13461a6620800000000000000
+      internalID: 2768049398487939723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_203
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef712d118ef99520800000000000000
+      internalID: 2709476481333034988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nebula_wisps_204
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 6
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76eac54a08b64a40800000000000000
+      internalID: 5352167561436522107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nebula_wisps_0: 6219669860298697553
+      nebula_wisps_1: 8159906553028479541
+      nebula_wisps_10: -6543943539821722707
+      nebula_wisps_100: 5491386143240879726
+      nebula_wisps_101: 2685051392142495801
+      nebula_wisps_102: 8758892090594130601
+      nebula_wisps_103: 1556397168720211509
+      nebula_wisps_104: 5203770834137070586
+      nebula_wisps_105: 8428831952273388576
+      nebula_wisps_106: 4282208141155222890
+      nebula_wisps_107: 7438816405273682144
+      nebula_wisps_108: 5857289655068148400
+      nebula_wisps_109: 6234090924935201130
+      nebula_wisps_11: -5612282790173909967
+      nebula_wisps_110: -3032092592233855682
+      nebula_wisps_111: 8908016508858840355
+      nebula_wisps_112: -3464363737305151353
+      nebula_wisps_113: 7525919568763597690
+      nebula_wisps_114: 2816673778137602365
+      nebula_wisps_115: 174178479149563410
+      nebula_wisps_116: -1966172270562555194
+      nebula_wisps_117: -2469578183173099796
+      nebula_wisps_118: 7460483604256695788
+      nebula_wisps_119: 5357810503261910620
+      nebula_wisps_12: 6041712879046967487
+      nebula_wisps_120: 1437320639041389359
+      nebula_wisps_121: -3217514679236880055
+      nebula_wisps_122: -4809300521309180651
+      nebula_wisps_123: -7842378271674613064
+      nebula_wisps_124: 3122701125993906125
+      nebula_wisps_125: 4520812370109700766
+      nebula_wisps_126: -4656324935809254028
+      nebula_wisps_127: -7936745834334638431
+      nebula_wisps_128: -6961534379940902592
+      nebula_wisps_129: -2561963411829546097
+      nebula_wisps_13: -140882748215838375
+      nebula_wisps_130: -4510251735742183919
+      nebula_wisps_131: -8694615426815866756
+      nebula_wisps_132: 1140611150082991767
+      nebula_wisps_133: 5745888794995291848
+      nebula_wisps_134: 8724107112899060282
+      nebula_wisps_135: 6341070979564377879
+      nebula_wisps_136: -8816448504668508710
+      nebula_wisps_137: -8067513955886633919
+      nebula_wisps_138: 1341293689790215823
+      nebula_wisps_139: -3840815371658255925
+      nebula_wisps_14: 4935576952207187699
+      nebula_wisps_140: -345450324670190975
+      nebula_wisps_141: 5235057075469007021
+      nebula_wisps_142: 2166567506997806006
+      nebula_wisps_143: 8857899162250593196
+      nebula_wisps_144: 5867421318122032565
+      nebula_wisps_145: -5934351434216132976
+      nebula_wisps_146: 3825124703811497648
+      nebula_wisps_147: 1049946594343036298
+      nebula_wisps_148: -263647468193739884
+      nebula_wisps_149: -4825353969571307180
+      nebula_wisps_15: -8750512019758958471
+      nebula_wisps_150: 3050223956271143281
+      nebula_wisps_151: 8688356855252694251
+      nebula_wisps_152: 7821283089661270929
+      nebula_wisps_153: 3361630310234755422
+      nebula_wisps_154: 3366860601753142176
+      nebula_wisps_155: -5914530233360543574
+      nebula_wisps_156: 7565902627590106508
+      nebula_wisps_157: -7314819059251540571
+      nebula_wisps_158: 1184793402634219882
+      nebula_wisps_159: -5805322570366794804
+      nebula_wisps_16: -4433637569040471313
+      nebula_wisps_160: -7193696540974039163
+      nebula_wisps_161: -7092460907902855594
+      nebula_wisps_162: -2379321595466681273
+      nebula_wisps_163: 3326969293705953195
+      nebula_wisps_164: -3304780040429650617
+      nebula_wisps_165: -4299585983602794512
+      nebula_wisps_166: 5245939782964787688
+      nebula_wisps_167: -6602503748310483593
+      nebula_wisps_168: -1261181653656183452
+      nebula_wisps_169: -1927247331195077695
+      nebula_wisps_17: -1840585803963398158
+      nebula_wisps_170: 7400700145350811979
+      nebula_wisps_171: -6560804639037004258
+      nebula_wisps_172: 6532882520951949803
+      nebula_wisps_173: 2171954415914323916
+      nebula_wisps_174: -929236075183257111
+      nebula_wisps_175: 1624216071069647678
+      nebula_wisps_176: -3818171794523788082
+      nebula_wisps_177: -6028729446222292882
+      nebula_wisps_178: -2371134858413082301
+      nebula_wisps_179: -4982077194324099645
+      nebula_wisps_18: -8238458024172898538
+      nebula_wisps_180: 4176601207973254180
+      nebula_wisps_181: 7234891740902603757
+      nebula_wisps_182: -6487012216968282971
+      nebula_wisps_183: -4665504561864218506
+      nebula_wisps_184: 7413040099912203585
+      nebula_wisps_185: 295429517958659507
+      nebula_wisps_186: -8344547034440984964
+      nebula_wisps_187: 294094564254479433
+      nebula_wisps_188: 2292077678634334153
+      nebula_wisps_189: 7125060385727669701
+      nebula_wisps_19: -6494939110819114946
+      nebula_wisps_190: 225066699979761217
+      nebula_wisps_191: 5649930268798385458
+      nebula_wisps_192: -6861843337701268910
+      nebula_wisps_193: -4224071815290285607
+      nebula_wisps_194: -6795040141305207760
+      nebula_wisps_195: -2325801272731281625
+      nebula_wisps_196: -4557325145484313549
+      nebula_wisps_197: -3889161855005903448
+      nebula_wisps_198: -860694041654648999
+      nebula_wisps_199: -1119227616376513484
+      nebula_wisps_2: 253862156650094172
+      nebula_wisps_20: -8164831831153606419
+      nebula_wisps_200: -8855994743934663949
+      nebula_wisps_201: -467345063262918248
+      nebula_wisps_202: 2768049398487939723
+      nebula_wisps_203: 2709476481333034988
+      nebula_wisps_204: 5352167561436522107
+      nebula_wisps_21: 3369769956409020505
+      nebula_wisps_22: 1533413550620403126
+      nebula_wisps_23: -2155796408318381025
+      nebula_wisps_24: -2314959996380789079
+      nebula_wisps_25: -8527473460563141917
+      nebula_wisps_26: 8909741570652304645
+      nebula_wisps_27: -873773194129558067
+      nebula_wisps_28: 9219537086791745864
+      nebula_wisps_29: 6878424480729542074
+      nebula_wisps_3: -3105259039066474019
+      nebula_wisps_30: -2429797772523541656
+      nebula_wisps_31: -3049900633079349836
+      nebula_wisps_32: -7847452832144474758
+      nebula_wisps_33: -448503988928918917
+      nebula_wisps_34: -3925978275547573445
+      nebula_wisps_35: -3116215676432025028
+      nebula_wisps_36: -5761851134186261066
+      nebula_wisps_37: 7376838631980280875
+      nebula_wisps_38: 5596711626102930322
+      nebula_wisps_39: 5955006949315688814
+      nebula_wisps_4: -2772458982904619144
+      nebula_wisps_40: -8113073722052750528
+      nebula_wisps_41: -5638722929154984201
+      nebula_wisps_42: -7134450423664111650
+      nebula_wisps_43: 2687661104752648560
+      nebula_wisps_44: 7034230180331187339
+      nebula_wisps_45: 874738865724681897
+      nebula_wisps_46: 6299405724306498474
+      nebula_wisps_47: -7658654322950628779
+      nebula_wisps_48: -242135461088888932
+      nebula_wisps_49: -8254242223606573881
+      nebula_wisps_5: 5005034073922634610
+      nebula_wisps_50: 5702061411337280413
+      nebula_wisps_51: -2711502328335776954
+      nebula_wisps_52: -6858069094985825887
+      nebula_wisps_53: 8348142993398274055
+      nebula_wisps_54: 1697510216696784712
+      nebula_wisps_55: 2407643010137586105
+      nebula_wisps_56: -2291480059493460330
+      nebula_wisps_57: -4893590668963452795
+      nebula_wisps_58: 9030316991280248587
+      nebula_wisps_59: 429301664254885915
+      nebula_wisps_6: 5662279136447803985
+      nebula_wisps_60: 7265940042289048779
+      nebula_wisps_61: 467441701310517488
+      nebula_wisps_62: 4942946082808423726
+      nebula_wisps_63: 2915714665029418137
+      nebula_wisps_64: 7344449277465910530
+      nebula_wisps_65: -6133902736353331899
+      nebula_wisps_66: 6071380267779151604
+      nebula_wisps_67: -2325298898850434366
+      nebula_wisps_68: 4280537452810226158
+      nebula_wisps_69: 7416069956129060083
+      nebula_wisps_7: -8364564802761185656
+      nebula_wisps_70: 6335663762774125416
+      nebula_wisps_71: 648606477530856838
+      nebula_wisps_72: -8061253278967944318
+      nebula_wisps_73: -840839765687228643
+      nebula_wisps_74: 8364509605953754344
+      nebula_wisps_75: -3246038688696100968
+      nebula_wisps_76: 5528284064848140138
+      nebula_wisps_77: 1796824887307033196
+      nebula_wisps_78: 3048088282712746004
+      nebula_wisps_79: -6430978279325891039
+      nebula_wisps_8: 660418620133069158
+      nebula_wisps_80: 4606399703182463278
+      nebula_wisps_81: 1601647387482698129
+      nebula_wisps_82: -1217056106092380402
+      nebula_wisps_83: 6331341063273255058
+      nebula_wisps_84: 891462541595912298
+      nebula_wisps_85: -5553921373763535552
+      nebula_wisps_86: -8924724800576536118
+      nebula_wisps_87: -808241621873040876
+      nebula_wisps_88: -211924685096461999
+      nebula_wisps_89: 1095538040304659360
+      nebula_wisps_9: 5117333628915749575
+      nebula_wisps_90: -5971798037529075036
+      nebula_wisps_91: -8335102785527818592
+      nebula_wisps_92: -6015411910417089560
+      nebula_wisps_93: -5470778517222361008
+      nebula_wisps_94: 2829630853091522960
+      nebula_wisps_95: -482741831219232937
+      nebula_wisps_96: 5266593129662496768
+      nebula_wisps_97: -320764864339216254
+      nebula_wisps_98: -2265978368349435133
+      nebula_wisps_99: -2113638191368556756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
