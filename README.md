@@ -3,6 +3,10 @@
 2D-Arcade-Space-Shooter (Unity 6000.6.2f1, URP 2D) mit Roguelite-Elementen.
 Du verteidigst die letzte Menschenkolonie auf einem schwebenden Asteroiden gegen eine Invasionsflotte.
 
+## Lokal starten
+
+Das Repository in Unity Hub als Projekt hinzufügen und mit Unity **6000.6.2f1** öffnen. Nach dem Import die Szene [`Assets/_Starfall/Scenes/Starfall.unity`](Assets/_Starfall/Scenes/Starfall.unity) öffnen und im Editor **Play** drücken. Für eine eigenständige Windows-Anwendung siehe [Build](#build).
+
 ## Der Twist: das AEGIS-Gitter
 
 Über der Kolonie wölbt sich eine Schildkuppel aus 10 Segmenten.
@@ -222,12 +226,12 @@ Hangar, Nachschubdepot und Versuchslabor sind als gemeinsamer Bereich „Fleet O
 
 ## Build
 
-- Windows-Build: `Builds/Windows/StarfallLastDefense.exe`
+- Für den Windows-x64-Build wird Windows Build Support im Unity Editor benötigt. Die erzeugte Anwendung liegt unter `Builds/Windows/StarfallLastDefense.exe`. Der Ordner `Builds/` wird von Git ignoriert.
 - Reproduzierbar neu bauen (Assets, Prefabs, Szene, Player-Settings und Build):
   ```
   Unity.exe -batchmode -projectPath . -executeMethod Starfall.EditorTools.StarfallBuilder.SetupAndBuild -quit
   ```
-  oder im Editor über das Menü **Starfall → 1. Setup Project** und **Starfall → 2. Build Windows**.
+  Den Befehl im Projektordner mit dem Pfad zur installierten `Unity.exe` ausführen. Im Editor stehen **Starfall → 1. Setup Project (assets, prefabs, scene)** und **Starfall → 2. Build Windows (x64)** zur Verfügung.
 - Grafiken und Sounds neu erzeugen: `python Tools/generate_art.py`, `generate_fleet_art.py`, `generate_dome_art.py`, `generate_menu_art.py`, `generate_colony_art.py` und `generate_audio.py` (benötigt numpy, scipy, Pillow).
 
 ## Projektstruktur
@@ -310,5 +314,4 @@ Verwendete Unity-Pakete: URP, Input System, uGUI (Unity Companion License).
 ## Für einen Steam-Release noch offen
 
 - Steamworks-Integration (Steamworks.NET oder Facepunch.Steamworks, App-ID, Achievements, Cloud-Saves) ist nicht enthalten. Dafür braucht es ein Steam-Partner-Konto.
-- Eine eigene, mitgelieferte Schrift (z. B. OFL-lizenziert) statt der Systemschrift ist empfehlenswert, damit das Spiel auch unter Linux/Steam Deck identisch aussieht.
 - Store-Assets (Capsule-Art, Trailer) und ein menschlicher Balancing-Test.
